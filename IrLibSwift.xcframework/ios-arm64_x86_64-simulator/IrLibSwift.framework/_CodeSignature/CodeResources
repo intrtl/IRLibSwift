@@ -10,7 +10,7 @@
 		</data>
 		<key>AbsenceReasonsSelect.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		Fihgjqbp5iWnBQb6CY9ZNbqOX+Q=
+		rFGeyUN0+t6qXnRDgx4KAHWjhh0=
 		</data>
 		<key>AbsenceReasonsSelect.storyboardc/Info.plist</key>
 		<data>
@@ -18,15 +18,15 @@
 		</data>
 		<key>ActionButtonCell.nib</key>
 		<data>
-		dU4BlM6P95oOa+EG9K22V5jUG3g=
+		EJB9PB8B96y6M1lCk1TUlrVVSj8=
 		</data>
 		<key>ActiveVisitView.nib</key>
 		<data>
-		GkmKcWkJIm8qiVg0p9/b5xZaWVo=
+		Okd1Md3NBxZcYh/NLA0EmtIpiVQ=
 		</data>
 		<key>AddPhotoPlaceholderCell.nib</key>
 		<data>
-		IDwxg3L8t92Ny7dXDBKYVW4oziw=
+		IHUgluhqEFwWd9uHKuOKLjPlJ68=
 		</data>
 		<key>AppDocs.storyboardc/AppDocsViewController.nib</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>AppDocs.storyboardc/AyY-Nc-I4C-view-7c2-rF-wro.nib</key>
 		<data>
-		EUAv4wdEuUhunbGu5C14oGmV1oE=
+		6KbtsZCBicyqyjbh7c/HqMZnLZw=
 		</data>
 		<key>AppDocs.storyboardc/Info.plist</key>
 		<data>
@@ -42,11 +42,35 @@
 		</data>
 		<key>AppDocsCell.nib</key>
 		<data>
-		f1kjPs3+vv1BrJ34xwfL0hack0M=
+		FhTR8rGSkEK5Qx31beRIkiLmm+A=
+		</data>
+		<key>AppInfo.storyboardc/AppInfoViewController.nib</key>
+		<data>
+		0uVkRq43I/Lk/gnwDiQiUoYrN8s=
+		</data>
+		<key>AppInfo.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
+		<data>
+		20l+CsbISY1kBiuSxD8XO8MJ2eo=
+		</data>
+		<key>AppInfo.storyboardc/Info.plist</key>
+		<data>
+		HX9zibFuYXMAnIraCoGv3pZxSOU=
+		</data>
+		<key>AppSettings.storyboardc/AppSettingsViewController.nib</key>
+		<data>
+		jM1ISv7vUN+kEnOqPGozw0fmO3Y=
+		</data>
+		<key>AppSettings.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
+		<data>
+		ATM48Dg+nhHnP33HngRpYWdCg5c=
+		</data>
+		<key>AppSettings.storyboardc/Info.plist</key>
+		<data>
+		upJHUPbo3CEyIy+Pg7yTVO1BuHc=
 		</data>
 		<key>Assets.car</key>
 		<data>
-		exj/70+WgDTr4yqgvScd19T7Hzo=
+		93CkllX/1Wx5+xeBKBMjPDYOscs=
 		</data>
 		<key>AssortmentMatrixDetails.storyboardc/AssortmentMatrixDetailsViewController.nib</key>
 		<data>
@@ -54,7 +78,7 @@
 		</data>
 		<key>AssortmentMatrixDetails.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		GDRxD8xJnZtB18WgxeHbgtGlQ3A=
+		42BY03gZH5CAvVVqT6souAxqEUc=
 		</data>
 		<key>AssortmentMatrixDetails.storyboardc/Info.plist</key>
 		<data>
@@ -62,15 +86,15 @@
 		</data>
 		<key>AssortmentMatrixDetailsCategoryCell.nib</key>
 		<data>
-		CugzUVJgSYxGjkSYr31S3ClXUq0=
+		iUMN8601ZYfXovEPe6xlhukf+3o=
 		</data>
 		<key>AssortmentMatrixDetailsProductCell.nib</key>
 		<data>
-		UVcMjYohyXJcFd5bZYNRubkC4A4=
+		vCTNMz/N9POV4hroNIdDbfLAJZs=
 		</data>
 		<key>AssortmentMatrixDetailsTotalCell.nib</key>
 		<data>
-		ynMBR3+KHW4DnotQAUnjWAnw2qI=
+		P0VGU6wK+ffK8FncRichc1keWVs=
 		</data>
 		<key>AssortmentMatrixList.storyboardc/AssortmentMatrixListViewController.nib</key>
 		<data>
@@ -78,7 +102,7 @@
 		</data>
 		<key>AssortmentMatrixList.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		GDRxD8xJnZtB18WgxeHbgtGlQ3A=
+		42BY03gZH5CAvVVqT6souAxqEUc=
 		</data>
 		<key>AssortmentMatrixList.storyboardc/Info.plist</key>
 		<data>
@@ -86,11 +110,11 @@
 		</data>
 		<key>AssortmentMatrixListCell.nib</key>
 		<data>
-		WNcbJDIeIL263u9MmnVfJUmtX2Q=
+		AXfDBvnr57vo75BMfoqA3IGDuuw=
 		</data>
 		<key>BarCode.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		rQtcAoRdBmCgTdu4Es399RWI9Hw=
+		kATbX4S3skcaRrAls7zuf/oMK+k=
 		</data>
 		<key>BarCode.storyboardc/BarCodeViewController.nib</key>
 		<data>
@@ -102,7 +126,7 @@
 		</data>
 		<key>BarcodeScanner.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		0QFojJcsK3hyCyQ5aMYD5u0ffAw=
+		5ZM2tbYIbgazAJWn1Yw9bq+UGns=
 		</data>
 		<key>BarcodeScanner.storyboardc/BarcodeScannerViewController.nib</key>
 		<data>
@@ -122,27 +146,27 @@
 		</data>
 		<key>BottomActionSheet.storyboardc/lsV-cz-tEV-view-IWr-cP-KKE.nib</key>
 		<data>
-		PHsVtieRtOjoXbv3fNC3Upjtd9w=
+		IBcq1stvrbMD3MRJsbOETucILKM=
 		</data>
 		<key>BottomActionSheetCell.nib</key>
 		<data>
-		7Nhzts1WFrwXzii/tGq3VmzYkzo=
+		62GwVv9Pq+j/lzlD/JT0KCfdB0c=
 		</data>
 		<key>BottomActionSheetInformationCell.nib</key>
 		<data>
-		uvCH6ubbY+EY9A9GM8kFtgt8m7c=
+		1afhqeryqXBwgmZ4FYFd1KG0t5w=
 		</data>
 		<key>BottomActionSheetTextFieldCell.nib</key>
 		<data>
-		p3mYSqCAmf3FEFtvE1tILWh2D/M=
+		lFHgf+vOt2taXaBdc9B9Dnlku+Q=
 		</data>
 		<key>BottomActionSheetTitleCell.nib</key>
 		<data>
-		8C9ggEyC3AnqBjs7nVOyvabUvIk=
+		7wHBWbOKaTRRsgJJGjZDTfVv1qc=
 		</data>
 		<key>Camera.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		9Ue7CrWrN0QeUsGeyQ7kpY8Yk5o=
+		PGLxORIwP/OOwUZ5y9e2BIhnDiA=
 		</data>
 		<key>Camera.storyboardc/CameraViewController.nib</key>
 		<data>
@@ -154,19 +178,19 @@
 		</data>
 		<key>CameraAngleSelectorView.nib</key>
 		<data>
-		6+J9yUtnCDycVUHMZA8y+DzL8kU=
+		pgJAISUIUETIJPKoF+kWYMp6LD8=
 		</data>
 		<key>CameraTimerView.nib</key>
 		<data>
-		GcSR3P9sK/TQQVR4RbyIfGZBBGk=
+		iSCJDyYHiqpXYMAtM0BBcWOkxB0=
 		</data>
 		<key>CaptureGridAndFrameView.nib</key>
 		<data>
-		ub31ubvpT0JIuJLSw8I4AbZDUnA=
+		lmi0/rhwvgUZH27Q8XDe1BFL5ZA=
 		</data>
 		<key>ClosedGalleryPhotoCell.nib</key>
 		<data>
-		9XjFRTMtJ11F7z5Aq3QtkU7k9TE=
+		vK/IXLCL/1xVpbY8WWRB8pVqO2w=
 		</data>
 		<key>CropPreview.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
@@ -182,7 +206,7 @@
 		</data>
 		<key>CurrentVisitDataSync.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		zo9xb0Iqw4nIOcIhvWDzvWB0vQc=
+		HnVcCHp3h0szwllxs+A8XKAyJrs=
 		</data>
 		<key>CurrentVisitDataSync.storyboardc/CurrentVisitDataSyncViewController.nib</key>
 		<data>
@@ -194,7 +218,7 @@
 		</data>
 		<key>DataSync.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		QDelV/JoDI5F2lLJWGXw3Du8/n0=
+		VGJ23fgcsOJC0DwexDo6OBNUmqA=
 		</data>
 		<key>DataSync.storyboardc/DataSyncViewController.nib</key>
 		<data>
@@ -206,31 +230,31 @@
 		</data>
 		<key>DataSyncButtonCell.nib</key>
 		<data>
-		rKpJCceWzOuny04iaGFhdSIxako=
+		VohEf2jdoPUFzTgs1G1MM56M+Tk=
 		</data>
 		<key>DataSyncLoadingCell.nib</key>
 		<data>
-		C6tbW2tbb9Qm9BQCXzkVNvPxu+k=
+		bbttC/BmFWhgjVRperPnJkZrkYU=
 		</data>
 		<key>DataSyncStatCell.nib</key>
 		<data>
-		TE3NleMhNUHYde7iBcOOwpL0PWY=
+		M6E/FqEYGd1RMUxb2nTpRl7UeII=
 		</data>
 		<key>DataSyncSuccessCell.nib</key>
 		<data>
-		AxeKtfmH4eQQRFpYtZD6wUEK8Lo=
+		aDC4LEe1eNKw02vlTiHGgTTwhwA=
 		</data>
 		<key>DebugActionCell.nib</key>
 		<data>
-		9GfMlJ72WwUFuceBSAUOox2r+ik=
+		t4rWO8zjiiO3Ug6NOvzqZ1kmksQ=
 		</data>
 		<key>DebugFeatureCell.nib</key>
 		<data>
-		LQgsno1ms6MJM19YhOjJFjwmllk=
+		kCCL3ce9H9/JIxBDFu5lGGk34bw=
 		</data>
 		<key>DebugFeaturesSettings.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		GDRxD8xJnZtB18WgxeHbgtGlQ3A=
+		42BY03gZH5CAvVVqT6souAxqEUc=
 		</data>
 		<key>DebugFeaturesSettings.storyboardc/DebugFeaturesSettingsViewController.nib</key>
 		<data>
@@ -242,11 +266,11 @@
 		</data>
 		<key>DiagramReportCollectionViewCell.nib</key>
 		<data>
-		xAxL/QFHS5hhRYBDG08ubnKgQ0Y=
+		kcTGKmLufsfeGS33K2su2N5lYk0=
 		</data>
 		<key>EnterComment.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		iyQokMYyhXBev8d3ZZQbEIlUqGo=
+		PjiMJ60iZheHFmVseKZekNiBfrk=
 		</data>
 		<key>EnterComment.storyboardc/EnterCommentViewController.nib</key>
 		<data>
@@ -256,17 +280,9 @@
 		<data>
 		1xWokcmobr9Q3CtKLyb13ev1ZlQ=
 		</data>
-		<key>FeatureInfoNotificationCell.nib</key>
-		<data>
-		vsAu5cfzb/B437fZ81JnplMJ8qc=
-		</data>
-		<key>FeatureInfoNotificationView.nib</key>
-		<data>
-		6WUrzB6Bg1R9OcxGmcadgspbUqc=
-		</data>
 		<key>FullScreenGallery.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		gRCpvB9kONf3CM3Hy3pWwsprP5o=
+		PWnLM3JnAtpVZ5FiUEYWnWWVYak=
 		</data>
 		<key>FullScreenGallery.storyboardc/FullScreenGalleryViewController.nib</key>
 		<data>
@@ -278,23 +294,23 @@
 		</data>
 		<key>FullScreenGalleryPhotoCell.nib</key>
 		<data>
-		yafgCbc2v2StLLhkcLNBL5sHuR0=
+		z0oy8O3Xdnw+0xkAWY/VLw/IjKI=
 		</data>
 		<key>FullScreenGallerySceneTypeView.nib</key>
 		<data>
-		PxqvUzVnCgcGR7kQ6eQYqh/jXcA=
+		jgPdzbaq471F5sY0y7c4EGTbPBQ=
 		</data>
 		<key>GalleryPhotoCell.nib</key>
 		<data>
-		5qZVtOY3UvANtOsCCqJq0AFIbhU=
+		1eIOI9Fb4aeJ8rnnjUy5vV/6+4Y=
 		</data>
 		<key>GallerySceneCell.nib</key>
 		<data>
-		mqpwwC5N4F2PiwLbHTWv2ptAkjA=
+		n8SHioJcpR3brQYiakkws7R5gtc=
 		</data>
 		<key>GalleryStitchedPhotoCell.nib</key>
 		<data>
-		JClmNwc07tH/luzY2id4JxrrPJE=
+		R5byEOSKvTvH/6I7g2GgvIhKf7Y=
 		</data>
 		<key>GoogleService-Info-com.ailet.ailetglobal.plist</key>
 		<data>
@@ -308,9 +324,9 @@
 		<data>
 		4avl0LKdbeqIn0rHztYu5UH2gTc=
 		</data>
-		<key>GoogleService-Info-com.ailet.shelfex.plist</key>
+		<key>GoogleService-Info-com.ailet.logista.plist</key>
 		<data>
-		4j+c8jNjohbO2c4b5eySgimIAh4=
+		ZkbjdNvW24m8Y64KDqAm84N2jJ8=
 		</data>
 		<key>GoogleService-Info-com.intrtl.jedaipro.plist</key>
 		<data>
@@ -322,7 +338,7 @@
 		</data>
 		<key>HeaderTitleCell.nib</key>
 		<data>
-		hYfOvL84Jhul1Up9rvGkFJfVKa8=
+		JaA5NkqvoxmnOHpYqW5Ih7/8XxE=
 		</data>
 		<key>Headers/DefaultRealogramCoordinatesTransformer.h</key>
 		<data>
@@ -330,15 +346,15 @@
 		</data>
 		<key>Headers/IrLibSwift-Swift-Fixed.h</key>
 		<data>
-		uL/1MBbJ7v4f8k82sLgGa81bXsw=
+		WnC42q+SyNQeUNUmzqo4FtB3I8c=
 		</data>
 		<key>Headers/IrLibSwift-Swift.h</key>
 		<data>
-		+UmCWfwX+7pr2m71LTzoMkyGqxQ=
+		zqY0WnuOwyyk/1nadFKKntRdeS8=
 		</data>
 		<key>Headers/IrLibSwift.h</key>
 		<data>
-		MS0TRvrSDUBFzBP8Ftzku7ZHJ/w=
+		LN4mNAvKVsSrJzQIsJvPvRtKrOw=
 		</data>
 		<key>Headers/OpenCVImageBlurAnalyzer.h</key>
 		<data>
@@ -366,7 +382,7 @@
 		</data>
 		<key>HorizontalGallery.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		Y4k+EHliqHrFUpISvzuDbXCw5e4=
+		vUCggaNwIkWwvX0+ggUCCzQKKmg=
 		</data>
 		<key>HorizontalGallery.storyboardc/HorizontalGalleryViewController.nib</key>
 		<data>
@@ -378,11 +394,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		rOIf89LF69lNygcjxp1qfVAV2xY=
+		Kt8dHp41AzEgejNVJMoW0VGlZtQ=
 		</data>
 		<key>InfoCarousel.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		38EDJqcIIjFisq89vzqFaXmbesM=
+		2/bYtZgvEYWVH1xLGl8GW162Hr0=
 		</data>
 		<key>InfoCarousel.storyboardc/Info.plist</key>
 		<data>
@@ -394,11 +410,11 @@
 		</data>
 		<key>LocationGpsCheckActionCell.nib</key>
 		<data>
-		FIAxlQYiFn7r+fpNIW0ZjTk5CHo=
+		J7DkYpec2KtwGayVaJ1i0Fj4fpA=
 		</data>
 		<key>ManageAppData.storyboardc/8kb-G1-a3M-view-8aQ-Li-1kn.nib</key>
 		<data>
-		kD9U7erdgeKi49YNDYwmxEqa7WI=
+		orqmnf2fyg9ZRVj6agay/pUeoDI=
 		</data>
 		<key>ManageAppData.storyboardc/Info.plist</key>
 		<data>
@@ -410,67 +426,67 @@
 		</data>
 		<key>ManageAppDataCell.nib</key>
 		<data>
-		KR7jqu+KoFQGP+ug5vtR3AvuKAg=
+		FjZaqYpmu0+fcF6X/SHM+rZ8+mY=
 		</data>
 		<key>Modules/IrLibSwift.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		9ckAYTZ2FVuj9b9+TWR5Hd/fUww=
+		xOH6W5cRDpZ6PpOJs2RJXonZUoQ=
 		</data>
 		<key>Modules/IrLibSwift.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		dg4N4z9Y1tRbnBgPZiSg6CNKQKI=
+		nKeYHbl+AMGfM1ChwUq4H8BJAyM=
 		</data>
 		<key>Modules/IrLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		hizCIlUlosz0FdFE03+EGlGwOhs=
+		qwWm2IL4QVYX22jS4fpOAeIO1Jw=
 		</data>
 		<key>Modules/IrLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		dg4N4z9Y1tRbnBgPZiSg6CNKQKI=
+		nKeYHbl+AMGfM1ChwUq4H8BJAyM=
 		</data>
 		<key>Modules/IrLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		jZl9iNBITEYhA5opdDTIBQKU6rs=
+		3+MouJkO8qfcvOdyS8PeMd903Gs=
 		</data>
 		<key>Modules/IrLibSwift.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		2/xq9Qokj/qO9JZhRkWnp2uop8U=
+		1ujsFxH5hbb4mORu98F0kRe9sLc=
 		</data>
 		<key>Modules/IrLibSwift.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		gIJTU7WBRiW6iqpX9Vw6bV/FXaU=
+		rUMIDo0GpoxxRUrGAE00d15RjPQ=
 		</data>
 		<key>Modules/IrLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		PLBnRTTpUdyT0Fm/hEmRFQC0ugE=
+		XkrrorkRObgBam21L9vmdunyO9k=
 		</data>
 		<key>Modules/IrLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		gIJTU7WBRiW6iqpX9Vw6bV/FXaU=
+		rUMIDo0GpoxxRUrGAE00d15RjPQ=
 		</data>
 		<key>Modules/IrLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		zSRGj+eNpwCmxqQyCiEdA/gbINQ=
+		mcHwfr58JFElAozq3Q4p5f9RxQM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		cBzEX+FDB2i35Y7af5HsmYt1XB8=
+		O3WKdft2P9zK+Nh+vqKTnAWRTUQ=
 		</data>
 		<key>OOSCategoryTableHeaderView.nib</key>
 		<data>
-		uky0pbUmVjjeXyrhlcANe5Y651M=
+		8OE1Uh8wscfU3aRDsgOEJEyzG+g=
 		</data>
 		<key>OOSForRetailerInfoHeadersCell.nib</key>
 		<data>
-		w1hawSSOrkUTl1/Z/WHrT15gu3E=
+		ZoJT+Uk1zpR38b0xsd6Y7R8go5c=
 		</data>
 		<key>OOSForRetailerProductCell.nib</key>
 		<data>
-		oe13yaaC52+Vyah2uprWmVBm4FU=
+		YUmJa/muQ8UcfVN56+hEEHddXP8=
 		</data>
 		<key>OOSForRetailerProductViewer.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		GDRxD8xJnZtB18WgxeHbgtGlQ3A=
+		42BY03gZH5CAvVVqT6souAxqEUc=
 		</data>
 		<key>OOSForRetailerProductViewer.storyboardc/Info.plist</key>
 		<data>
@@ -482,7 +498,7 @@
 		</data>
 		<key>OOSForRetailerReport.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		s/53w6uzwEpqkYpNbi94m6LmLKw=
+		UrxMrXWOvLtm6WY1UACwv39ecGE=
 		</data>
 		<key>OOSForRetailerReport.storyboardc/Info.plist</key>
 		<data>
@@ -494,15 +510,15 @@
 		</data>
 		<key>OOSForRetailerSceneTypeCell.nib</key>
 		<data>
-		Db4HGaE8JPEkVZdz1svxmHVaqrw=
+		ynYsLIyjlO68PaayJx7dtAsNxhk=
 		</data>
 		<key>OOSProductTableViewCell.nib</key>
 		<data>
-		MqUvNGcN8Xf0dRfdgV3RyIp2GaU=
+		GB3oNjQOPjw4Yw//Z7D55anklRU=
 		</data>
 		<key>OOSReport.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		8Hq1gg1vBYCGF4BPWwnk9h59FKs=
+		VjXX2V0028T5GOwlR9DQZurpTDE=
 		</data>
 		<key>OOSReport.storyboardc/Info.plist</key>
 		<data>
@@ -514,23 +530,23 @@
 		</data>
 		<key>OOSReportSelectTableViewCell.nib</key>
 		<data>
-		8TIK34NQ0sTeyijfBbE6ubLLzWg=
+		B4n55vnnrnU+2fwBRQAbWdmhGWs=
 		</data>
 		<key>OSACategoryTableHeaderView.nib</key>
 		<data>
-		30lrEnaFxDXIP0Ym0aPzB9GgtuU=
+		f2V2/2Gi6MXRw+qggPk5aaYma7g=
 		</data>
 		<key>OSAHeadersTableViewCell.nib</key>
 		<data>
-		efuP0nBLXR8ckBVIldvkXiKeXVQ=
+		iKt+TRyY8xMHQj0LchiDjDvXoAI=
 		</data>
 		<key>OSAProductTableViewCell.nib</key>
 		<data>
-		m8nTVyfhDiNYqkok9vEFUk7trbM=
+		YjabqeRyQQivmtxUNKChAWWq1tE=
 		</data>
 		<key>OSAReport.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		dMxxxwZK4f+sIX+UVofJy/wTDWQ=
+		xcZAgjSNwvEyWBicF4Lw6rL6MVQ=
 		</data>
 		<key>OSAReport.storyboardc/Info.plist</key>
 		<data>
@@ -542,7 +558,7 @@
 		</data>
 		<key>POSMItemViewer.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		GDRxD8xJnZtB18WgxeHbgtGlQ3A=
+		42BY03gZH5CAvVVqT6souAxqEUc=
 		</data>
 		<key>POSMItemViewer.storyboardc/Info.plist</key>
 		<data>
@@ -554,7 +570,7 @@
 		</data>
 		<key>POSMMetricSelect.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		GDRxD8xJnZtB18WgxeHbgtGlQ3A=
+		42BY03gZH5CAvVVqT6souAxqEUc=
 		</data>
 		<key>POSMMetricSelect.storyboardc/Info.plist</key>
 		<data>
@@ -566,11 +582,11 @@
 		</data>
 		<key>POSMMetricSelectTableViewCell.nib</key>
 		<data>
-		qSMDbanUEfJ8CwiNWySI8cL1ll8=
+		Wat/tTc1QaZOcrAK4aMkAsqnsY8=
 		</data>
 		<key>POSMReport.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		fPB73MYoedjekUWoqf7JOoto+k4=
+		NpiflToa36RscUhpsSrfAVurwo0=
 		</data>
 		<key>POSMReport.storyboardc/Info.plist</key>
 		<data>
@@ -582,11 +598,11 @@
 		</data>
 		<key>POSMReportProductTableViewCell.nib</key>
 		<data>
-		+ZkRXqfJjP8RTKRBMBkOjFFDCVk=
+		5gx/upMOnbG0KY59HqkwX8ZEXkI=
 		</data>
 		<key>PadCamera.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		2ZCMKSdpSq2ixldmoK27jVergAI=
+		np/6qUdiMyBqG4FY2i8P0olIL8M=
 		</data>
 		<key>PadCamera.storyboardc/Info.plist</key>
 		<data>
@@ -594,11 +610,11 @@
 		</data>
 		<key>PadCamera.storyboardc/PadCameraViewController.nib</key>
 		<data>
-		mZTHGpx2HE81ab92Eov+0FTymkg=
+		xuVGbh/MkxGF6xGzE74+NPJx0Wg=
 		</data>
 		<key>PanoramaPreview.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		zTgtPifk7GJwB+m1GHOy1vc82Wg=
+		o/9yQI1HjqhaI2Kcez+E0KlbHSw=
 		</data>
 		<key>PanoramaPreview.storyboardc/Info.plist</key>
 		<data>
@@ -610,7 +626,7 @@
 		</data>
 		<key>PhotoBrowse.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		1DVg0AWqPHEtiPEWiJA1uA+A0qA=
+		pbmjUgiJIvR38tkFZthKlAeUG3k=
 		</data>
 		<key>PhotoBrowse.storyboardc/Info.plist</key>
 		<data>
@@ -622,7 +638,7 @@
 		</data>
 		<key>PhotoBrowseCrop.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		Lj8f5BUsUEHDooMS+OuY42rC6eM=
+		PZ7lXxZfCDRcQISuHb5lTr1CLyk=
 		</data>
 		<key>PhotoBrowseCrop.storyboardc/Info.plist</key>
 		<data>
@@ -634,11 +650,11 @@
 		</data>
 		<key>PhotoBrowseViewCell.nib</key>
 		<data>
-		ojjYuUcdj1lcnuzwXl6bYm7LRIE=
+		dwTeYihGYIwLEKY3ST7DvjZpxz0=
 		</data>
 		<key>PhotoErrorView.nib</key>
 		<data>
-		PCzfyWE7upFM2Ev5NootYgSz2DU=
+		wwhwcY/yJpmPsOSBfStjY6XLs48=
 		</data>
 		<key>PhotoPreview.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
@@ -654,7 +670,7 @@
 		</data>
 		<key>PlanogramDetails.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		GDRxD8xJnZtB18WgxeHbgtGlQ3A=
+		42BY03gZH5CAvVVqT6souAxqEUc=
 		</data>
 		<key>PlanogramDetails.storyboardc/Info.plist</key>
 		<data>
@@ -666,23 +682,23 @@
 		</data>
 		<key>PlanogramDetailsCategoryCell.nib</key>
 		<data>
-		lbX4F+MP9s69ATEC0C4XalalYg8=
+		18aOp7LYk7mqm/RikE3E1UrFIxQ=
 		</data>
 		<key>PlanogramDetailsSceneTypesCell.nib</key>
 		<data>
-		c9YEXV/SDzxXjnCDQPx7tJh2SO8=
+		8sDyZaj9HK9PfSt7ejMXOcxtxAk=
 		</data>
 		<key>PlanogramDetailsStatsCell.nib</key>
 		<data>
-		hH29kpmi0Xtl4h5Jzj6tSGadmVk=
+		pA2I1W4NRDH+NiOqo/d75/D4Lyo=
 		</data>
 		<key>PlanogramErrorCell.nib</key>
 		<data>
-		BOQzH8MwTEp5d2rjWHfadu9I4qA=
+		0gfOWMacieqIGHy7y6P64AWU79g=
 		</data>
 		<key>PlanogramErrorDetails.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		GDRxD8xJnZtB18WgxeHbgtGlQ3A=
+		42BY03gZH5CAvVVqT6souAxqEUc=
 		</data>
 		<key>PlanogramErrorDetails.storyboardc/Info.plist</key>
 		<data>
@@ -694,19 +710,19 @@
 		</data>
 		<key>PriceExecutionCategoryHeader.nib</key>
 		<data>
-		JxeDFyioUWXel4/MOWOIsAq6aJY=
+		C/YCgtJENY4ExePjl/0pciH4UoE=
 		</data>
 		<key>PriceExecutionIncorectPriceFilterCell.nib</key>
 		<data>
-		G8l2B9G4feGpVOoXdH/tK6m4nUU=
+		7CqJxzE11CGrGA6oW9VEbY9VL7c=
 		</data>
 		<key>PriceExecutionProductCell.nib</key>
 		<data>
-		UqJHtvaySU2lZNT1tsTQjt2yG18=
+		yboEPu3bwUy5oPe6h9AqRsjTbvc=
 		</data>
 		<key>PriceExecutionReport.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		F1zGzJ2k5Szn3SgTtJzLTddjG1g=
+		wQnfcVb2YBb/wLqYCel1XcLAvhI=
 		</data>
 		<key>PriceExecutionReport.storyboardc/Info.plist</key>
 		<data>
@@ -714,11 +730,11 @@
 		</data>
 		<key>PriceExecutionReport.storyboardc/PriceExecutionReportViewController.nib</key>
 		<data>
-		iLCy7FWP1n/zzg6VPzruiITFaAg=
+		aFDoWzvLsdgI+athsJwoLA/XuuE=
 		</data>
 		<key>Product.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		LLARaozHh+e1HQr8sNlfNcAOOtY=
+		zkFOH8Ve50pqeNZcPDzMrOT3gEE=
 		</data>
 		<key>Product.storyboardc/Info.plist</key>
 		<data>
@@ -730,23 +746,23 @@
 		</data>
 		<key>ProductBarcodeCell.nib</key>
 		<data>
-		+YB+RPJy8kD0akOTE9+pa7k+OmY=
+		msT3j1Tbqyts2U2X0hdrlFmAaok=
 		</data>
 		<key>ProductControlsCell.nib</key>
 		<data>
-		u4Al6dzwKfIbrZp0aaZPG6In9/E=
+		D69yuJ21ixUGzdPqSfoehODAcZ4=
 		</data>
 		<key>ProductFactCell.nib</key>
 		<data>
-		TdhlXwWBScMDzE2X8o+QtB0V3zc=
+		srtOcF6p2Sh7gVmD2uWP1uRCteg=
 		</data>
 		<key>ProductImageCell.nib</key>
 		<data>
-		WEpmaDPRKuVYfUfvlmRDBa5rQa4=
+		PzxrRcOB3Gm2FzDzdYC8YMEL8Ug=
 		</data>
 		<key>ProductImageViewer.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		UJe6Vu8NnitC9AV/LI1hIo3NfyU=
+		gQTIyumOCWhZQDvi/Ytb2uo7rkc=
 		</data>
 		<key>ProductImageViewer.storyboardc/Info.plist</key>
 		<data>
@@ -758,31 +774,31 @@
 		</data>
 		<key>ProductMissingSkuCell.nib</key>
 		<data>
-		GGi3UDkhhlCoa81hQ2owZ/xhHFo=
+		+Mqur12GG5HNi1UL5yzzZt08/yo=
 		</data>
 		<key>ProductOOSForRetailerInfoCell.nib</key>
 		<data>
-		/2kwqGiPyqHN1GS1cpM6tJUn7Ig=
+		hCzF/xv/F1ngXKd2jbSV3WmikQk=
 		</data>
 		<key>ProductPlanCell.nib</key>
 		<data>
-		l7+JvN79vf3V37k3eTtUIlFKIyk=
+		UtfbRw/1Rym8Sqx0YezlglviVog=
 		</data>
 		<key>ProductPriceRangeCell.nib</key>
 		<data>
-		fQhsDUfQ7FgENr9uTNWptPFG0B4=
+		hMqgL0D8SYSGioWyWo01OSnwr0U=
 		</data>
 		<key>ProductShowPhotoCell.nib</key>
 		<data>
-		0IUwBpH0Bg/TDG6n7PVdiKqASzM=
+		3KO1cjPtR3Rj9t0k3vfv9dsOXq8=
 		</data>
 		<key>ProductTitleCell.nib</key>
 		<data>
-		jxKeFFpBx1+M7VfLr3Magfq5xxo=
+		VS0VR0Z3pkChelthm1pb41tvKWU=
 		</data>
 		<key>ProductViewer.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		vboIR/B7wNQfUupXTzg2hCc/9lQ=
+		qxICZQ6wv84NiYAe4zadBzs8vvs=
 		</data>
 		<key>ProductViewer.storyboardc/Info.plist</key>
 		<data>
@@ -794,11 +810,11 @@
 		</data>
 		<key>RealogramCorrectionCell.nib</key>
 		<data>
-		vOzpLFgD7Z4Fub4pT3oJTwHEXUs=
+		pVsNKlc9cNh3pA4KLzG7ayEzkqw=
 		</data>
 		<key>RealogramDetails.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		09AoYDjXA8INzX2YoSm4EeXQTqM=
+		Z4pC559MXw6leFpsJ3KZ4Oy5uXA=
 		</data>
 		<key>RealogramDetails.storyboardc/Info.plist</key>
 		<data>
@@ -810,19 +826,19 @@
 		</data>
 		<key>RealogramDetailsCell.nib</key>
 		<data>
-		+t+9LPOpnUmWbgXO9AXwyZdWvmk=
+		j7kaU0q4LxLX+Jwa2AGz7YPd/oQ=
 		</data>
 		<key>ReasonCell.nib</key>
 		<data>
-		xnXB3IUQvl/JJBK4Vbm50YHsyZk=
+		Kae8G727+l5q33G5+ZRM1E+P5Nk=
 		</data>
 		<key>ReportBrandTableViewCell.nib</key>
 		<data>
-		H0+qq6U23Fmj7YB/mcYKThiqwFU=
+		14ZhbxOem/gq7Q0iPV5G+Qzg5KA=
 		</data>
 		<key>ReportFilterSelect.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		pP3U0uIwQLof0dk9mm/oCkyv558=
+		YSd978Q2w0IJIUO72pxxrs3M6z4=
 		</data>
 		<key>ReportFilterSelect.storyboardc/Info.plist</key>
 		<data>
@@ -834,15 +850,15 @@
 		</data>
 		<key>ReportFilterSelectCollectionViewCell.nib</key>
 		<data>
-		ZW8VO37Jyq4Zg4jqYesEUICtN8c=
+		IKKubWx1avfrngX8BUP50pLn8U0=
 		</data>
 		<key>ReportFilterValues.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		c5whvKM+wehkPvz0cGUfZGLLFpw=
+		vQLymf521uir+n8NIMxhmW44oR0=
 		</data>
 		<key>ReportFilterValues.storyboardc/DIt-eD-0gP-view-mEI-qQ-glM.nib</key>
 		<data>
-		tvfBagQiq35LxE+BxdrHtWeknTY=
+		+S6+mOanu/EufxarIDWYwwVCOU0=
 		</data>
 		<key>ReportFilterValues.storyboardc/FullScreenReportFilterValuesViewController.nib</key>
 		<data>
@@ -858,7 +874,7 @@
 		</data>
 		<key>ReportFilters.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		QLmX63Auqxo93glFXI7mbfYa1Gg=
+		NbYr/xTfE8VVKv1P175+QO76oG4=
 		</data>
 		<key>ReportFilters.storyboardc/Info.plist</key>
 		<data>
@@ -870,7 +886,7 @@
 		</data>
 		<key>ReportSwitchHeader.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		RN8AnzWcZMt0M1wsUO4fX7ml4zo=
+		56f/8RM21IHIxNjXESGs1zwItCc=
 		</data>
 		<key>ReportSwitchHeader.storyboardc/Info.plist</key>
 		<data>
@@ -878,7 +894,7 @@
 		</data>
 		<key>ReportSwitchHeader.storyboardc/ReportSwitchHeaderViewController.nib</key>
 		<data>
-		+Ikk9m3YIy/zE7hS7hfWIZsoZ1A=
+		kmVizKmJRbOrUr8C84cilkIx5xo=
 		</data>
 		<key>ReportSwitcher.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
@@ -894,7 +910,7 @@
 		</data>
 		<key>ReshootPhotoPreview.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		z7WlIRLYS1czSHkEkR8ogdgdB1I=
+		Cac/xgKXoj5jOsorKmikLFhuNj8=
 		</data>
 		<key>ReshootPhotoPreview.storyboardc/Info.plist</key>
 		<data>
@@ -906,23 +922,23 @@
 		</data>
 		<key>RetailTaskActionCell.nib</key>
 		<data>
-		Irjx79zeKxYqSDG/8zXhzesHjhU=
+		rNR/Mnfq97/nhiTiNWN4gDUUM9E=
 		</data>
 		<key>RetailTaskActionKPISwitchCell.nib</key>
 		<data>
-		Yglkjc1cLJxc5cqPLBPRcGrEVTk=
+		FzJRZxEJT916jMU1lyQFfCyIu94=
 		</data>
 		<key>RetailTaskActionSceneTypesCell.nib</key>
 		<data>
-		HTfPxswpLSeR9d0fHjWgAfpQ260=
+		Is11fXDphgeG0ASWoyJfpTbIDJ4=
 		</data>
 		<key>RetailTaskActionTimerCell.nib</key>
 		<data>
-		JC49E5guRBFh6VqnNAxENAe6QzE=
+		k+tLHIJ5DXwe9xLTincnK+0sYxA=
 		</data>
 		<key>RetailTaskAnketAction.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		5sSqlSo4E+MHRERtqhQoTRfaKSI=
+		XlJl6NcEtk+BxtjqcJxLkoFghR4=
 		</data>
 		<key>RetailTaskAnketAction.storyboardc/Info.plist</key>
 		<data>
@@ -934,11 +950,11 @@
 		</data>
 		<key>RetailTaskCell.nib</key>
 		<data>
-		tLtaEOdapvWdfiEt76JZiEjY23A=
+		TwHqnMdolkz09uX/c/Xh9CB4yQc=
 		</data>
 		<key>RetailTaskComment.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		MlCcbxvwGkT5vLXIHykzQrFCRiM=
+		KnM+GhUUe/72ZUGB+fUlhnrwvOU=
 		</data>
 		<key>RetailTaskComment.storyboardc/Info.plist</key>
 		<data>
@@ -946,15 +962,15 @@
 		</data>
 		<key>RetailTaskComment.storyboardc/RetailTaskCommentViewController.nib</key>
 		<data>
-		CYjLBpcuTfYdoIQabH9x3D3LWQk=
+		k8HPUfCdRMbjkV5fb/JmlODvDzU=
 		</data>
 		<key>RetailTaskCommentCell.nib</key>
 		<data>
-		u42U517QD7DxJMHkeRzNLodta/4=
+		P7pk8upJsd1n3lDflZeTTsLySPo=
 		</data>
 		<key>RetailTaskDetail.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		xLwRGERXsFsee4hUiuLEgAIPUgI=
+		U7p8GFBEYefTFwBMqBTZqZMSe7Y=
 		</data>
 		<key>RetailTaskDetail.storyboardc/Info.plist</key>
 		<data>
@@ -962,27 +978,27 @@
 		</data>
 		<key>RetailTaskDetail.storyboardc/RetailTaskDetailViewController.nib</key>
 		<data>
-		mT3QSZ1Nj+h8KfKk3BORUnwaDDY=
+		UL6jswol4I8w5phk3fqM6MZvsjs=
 		</data>
 		<key>RetailTaskImageGalleryCell.nib</key>
 		<data>
-		zR8b29CfQgvoo/ECpEe4kh5YZL8=
+		2gpeuW4UfF0YIi/S1aFhkv6bhQc=
 		</data>
 		<key>RetailTaskInfoCell.nib</key>
 		<data>
-		ckDzhT8yI2BSej+bHemwbWy2NJU=
+		v7R+E1Vm3Q5V7XLfmhhGSzAuaRA=
 		</data>
 		<key>RetailTaskIterationCell.nib</key>
 		<data>
-		Xno/YgWPpH2qxe6kCqU0gLgJUoE=
+		c6MbzUY9HUx4a0Pk2bQZXpRvONE=
 		</data>
 		<key>RetailTaskMaxScoreCell.nib</key>
 		<data>
-		3xY0FasS8hCPQjANrjMNKdrSz4s=
+		vUMkf9QA1R9zOhtHK4lvs65PPAg=
 		</data>
 		<key>RetailTaskShelfAuditAction.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		MJNEAOZqskqXqGZkLHnvng8hSQQ=
+		fkaSbk5Csl/52KE6wkDOKA5sim4=
 		</data>
 		<key>RetailTaskShelfAuditAction.storyboardc/Info.plist</key>
 		<data>
@@ -994,7 +1010,7 @@
 		</data>
 		<key>RetailTasks.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		sOkzGX71AD45OrUJhmCLLNte0iQ=
+		9CQObDqZOnM0De7yrZf83DXu7xk=
 		</data>
 		<key>RetailTasks.storyboardc/Info.plist</key>
 		<data>
@@ -1006,35 +1022,35 @@
 		</data>
 		<key>RouteInfoTableViewCell.nib</key>
 		<data>
-		BcIAXMpZKFsEpIt6QAN1yS/xguA=
+		IgaTj0xNp+UaoI5gy0e1yTYinJQ=
 		</data>
 		<key>RouteStoreTableViewCell.nib</key>
 		<data>
-		UjlryCPGrP27d0pRbSAeBQ5vYMI=
+		1qVr0ChuK9xUQmVJ01DwDhLrLo0=
 		</data>
 		<key>SOSBrandCell.nib</key>
 		<data>
-		SeQ7wnGZ1t6KAVIngnpqEsO9ETk=
+		w4EiD35ImWdLV4wmL4PO9EsNuC8=
 		</data>
 		<key>SOSCategoryCell.nib</key>
 		<data>
-		lp6Q1zx25ZYICXBMxnYumd8nC8o=
+		04E+clZYbKPgmYxNfY0uH8yAsIA=
 		</data>
 		<key>SOSFooterCollectionReusableView.nib</key>
 		<data>
-		jVFC7Qo+aUM5RKK01u6eZ9RlF/Q=
+		U7/33DeHRIyoKRez3yfVgvD2UnY=
 		</data>
 		<key>SOSHeaderCollectionReusableView.nib</key>
 		<data>
-		nEmv6V7Z/H7qkAvLZ3ikFdw2OXM=
+		TT9ss7x+uFe7SaLr0sfDRz+q9nk=
 		</data>
 		<key>SOSMacroCategoryCell.nib</key>
 		<data>
-		7Pq/HbOpuOBiVRMnwK3/g9Iljzs=
+		66L7R8A268duBOKzbi+N3owypOA=
 		</data>
 		<key>SOSReportListCollectionViewCell.nib</key>
 		<data>
-		pm2V6Z77ldH3PQacvVAysFjBzT4=
+		s6tWQFfv7VUTTOMbvVip+k2jzCc=
 		</data>
 		<key>SceneActionSheet.storyboardc/Info.plist</key>
 		<data>
@@ -1046,31 +1062,31 @@
 		</data>
 		<key>SceneActionSheet.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib</key>
 		<data>
-		DYwAiXPDxiTrBgDzVO4CwDt/+DE=
+		aKBn+HdKLZU1lfFe9D2Ux9sq/ds=
 		</data>
 		<key>SceneActionSheetActionCell.nib</key>
 		<data>
-		iRSkweZ9SHAUJNPPu0Z6VNp3vuc=
+		5Xxq0/9ciwLz8jag4D2Ylz2VZyI=
 		</data>
 		<key>SceneActionSheetDeleteCell.nib</key>
 		<data>
-		NqD+HtQ/HqNx+pCHbYOrzODxa0I=
+		yG/v/5q1ZNwDLeNTThymzRd8AOM=
 		</data>
 		<key>SceneActionSheetTitleCell.nib</key>
 		<data>
-		+5rLerP56ev0CJHx5Lb2LSEgBHo=
+		DKgxAJyx4yzu6Gz45lANV8RiSPM=
 		</data>
 		<key>SceneTypeCell.nib</key>
 		<data>
-		r5rIikYyN8zHodSjGOpsV+WEkOo=
+		xcwn4KaROpwYw0pDGUbUVBS9sGE=
 		</data>
 		<key>SceneTypeSectionTitle.nib</key>
 		<data>
-		nnZXEJ1kd21kuZPqhF4IC+B5NQM=
+		QtePKo43MB1A4gOCwWpxogHtv0o=
 		</data>
 		<key>SceneTypeSelect.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		aHZj53RpjCv98t/DJhehJ9Sc2zY=
+		5BLbGWkDk09QM471ubbbZotHAJc=
 		</data>
 		<key>SceneTypeSelect.storyboardc/Info.plist</key>
 		<data>
@@ -1082,15 +1098,15 @@
 		</data>
 		<key>SelectStoreTableViewCell.nib</key>
 		<data>
-		59mJqT6JtsdBN+PDfaH5ISOFB6U=
+		4JnBgcgrF9imKvpU5jesWXOQBdw=
 		</data>
 		<key>SelectedSceneTypeTitleCell.nib</key>
 		<data>
-		tUprJaAhYtvBKkGwk5G/zMCfd9U=
+		k3JmW5iZZWy/kuFs/xGQDdVa2E4=
 		</data>
 		<key>SendPhotosProgress-iPad.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		oZrOoHtZ8RvSgZ+wZofCSAkm4V8=
+		uWrszO9LNbsI8XqQjPxzD/SKy/4=
 		</data>
 		<key>SendPhotosProgress-iPad.storyboardc/Info.plist</key>
 		<data>
@@ -1102,7 +1118,7 @@
 		</data>
 		<key>SendPhotosProgress.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		W9q4bRM+TWLZpvo8l9kz37mdHrU=
+		L1cZC4CKnkuAul5fMO9KKrBTCw4=
 		</data>
 		<key>SendPhotosProgress.storyboardc/Info.plist</key>
 		<data>
@@ -1114,7 +1130,7 @@
 		</data>
 		<key>SfaTaskGpsCheckAction.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		1EjFOp17KMjL9qmsPZkpHCbQDdM=
+		8qB6CLSHfdz9kwl8UhCDgZXSggk=
 		</data>
 		<key>SfaTaskGpsCheckAction.storyboardc/Info.plist</key>
 		<data>
@@ -1126,7 +1142,7 @@
 		</data>
 		<key>SosReportDetails.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		KvAxRTgOwOovdoA9cVWSbm0UYYs=
+		wUDw0FjKsUOi+lfu7414JpMN2g8=
 		</data>
 		<key>SosReportDetails.storyboardc/Info.plist</key>
 		<data>
@@ -1134,11 +1150,11 @@
 		</data>
 		<key>SosReportDetails.storyboardc/SosReportDetailsViewController.nib</key>
 		<data>
-		0L49CYBNZ+vlt30CUFBYAwXCrVw=
+		OiS4qEig2S6KFFyV5JXMgtXNuuw=
 		</data>
 		<key>SosReportList.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		aja4P4IQl0kPaItiALQPgA4+DwI=
+		9hSnD9K6lO3tmtCvHZD0k0IPWZ4=
 		</data>
 		<key>SosReportList.storyboardc/Info.plist</key>
 		<data>
@@ -1150,7 +1166,7 @@
 		</data>
 		<key>StitchingPhotoPreview.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		kogH8o6jmNedZHtbLZ2jdwt9fuw=
+		lWfexPSmir1eMDI4g+StSzZw1ck=
 		</data>
 		<key>StitchingPhotoPreview.storyboardc/Info.plist</key>
 		<data>
@@ -1170,7 +1186,7 @@
 		</data>
 		<key>StoreDetailsAdditionalMenu.storyboardc/edX-Rx-7CA-view-L1K-FZ-rJN.nib</key>
 		<data>
-		09AoYDjXA8INzX2YoSm4EeXQTqM=
+		Z4pC559MXw6leFpsJ3KZ4Oy5uXA=
 		</data>
 		<key>StoreFilterDetails.storyboardc/Info.plist</key>
 		<data>
@@ -1178,23 +1194,23 @@
 		</data>
 		<key>StoreFilterDetails.storyboardc/StoreFilterDetailsViewController.nib</key>
 		<data>
-		lnOwyjHJSbLOeQ2ctXZNegyPWZg=
+		Sp4beQnUD3tIcGDgF/gH3x1MWw0=
 		</data>
 		<key>StoreFilterDetails.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib</key>
 		<data>
-		RvPXZILnSYPL0mItSJm/Dxpa+7w=
+		P1bWX7ch6Hvarn0z07TbUUEfP4c=
 		</data>
 		<key>StoreFilterDetailsCell.nib</key>
 		<data>
-		K2rM2Mq2kdozOMvZ2AeLLaZQahQ=
+		W+EXwcKGSJb+oaACk6Rwj//US8g=
 		</data>
 		<key>StoreFilterSwitchCell.nib</key>
 		<data>
-		WsXCfm5X0IPYLAFPstqTAxtPKfU=
+		05FEOSv0H5w3RILBTv+1xDJ7rzc=
 		</data>
 		<key>StoreFilterTypeCell.nib</key>
 		<data>
-		v7LKqz8Xjjb9qZ+jRIK8QTp+du4=
+		BIk/vw36GH7NtmLPw6MngMuJsr4=
 		</data>
 		<key>StoreFilters.storyboardc/Info.plist</key>
 		<data>
@@ -1202,19 +1218,19 @@
 		</data>
 		<key>StoreFilters.storyboardc/StoreFiltersViewController.nib</key>
 		<data>
-		9X1yZmQnaKDgYf6DO+yG4+9blMM=
+		YahWzaRUImRFThfSLkHmUmLGVJY=
 		</data>
 		<key>StoreFilters.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib</key>
 		<data>
-		h6GpbTH2DxFJPZ9zrssxNhOFHKg=
+		VD3dyGpq/vaFSU5/n3Gfz0Ihk9Y=
 		</data>
 		<key>StoreInfoView.nib</key>
 		<data>
-		Kv9k1Ne2KEtxVYwW3XQkB3wpKCc=
+		oFCCco6JZ9/8xvp6a3jEEKls8yc=
 		</data>
 		<key>StoreSfaTaskCell.nib</key>
 		<data>
-		jaQbwepletB/6ys2nAwDEbRz/Fk=
+		oMfpy2CAzoZ28U6q0DDiBWbSopU=
 		</data>
 		<key>Stores.storyboardc/Info.plist</key>
 		<data>
@@ -1222,23 +1238,27 @@
 		</data>
 		<key>Stores.storyboardc/StoreDetailsViewController.nib</key>
 		<data>
-		B/P3tULRf0y/+G4rtOnVc9rNx4o=
+		vTlK9lfNzA42wDwxECHMEK2LnWY=
 		</data>
 		<key>Stores.storyboardc/StoresViewController.nib</key>
 		<data>
-		hSVPNjApLktoaAG2cKtU8aykKX4=
+		/atu+T1zhDOuQHGGYljoG2ZVwDU=
 		</data>
 		<key>Stores.storyboardc/zVB-mz-WUB-view-cfX-nn-Lkc.nib</key>
 		<data>
-		hfDA1tGpsPYTEggpwOkaxofPg0g=
+		dFm/QMBAvP/xr949xaVvbTjCA6M=
 		</data>
 		<key>Stores.storyboardc/zWD-uu-9Xa-view-K9h-re-kAp.nib</key>
 		<data>
-		6hITZE6Eb0BFzi901YZYy1LrvPE=
+		RJLmaMdcCKzkRVQ/Ot+ngEKWJU8=
+		</data>
+		<key>StoresTipCell.nib</key>
+		<data>
+		+WyIl0IQfablHHh9MYt2dDFX3QI=
 		</data>
 		<key>SummaryReport.storyboardc/AyY-Nc-I4C-view-sOP-YQ-3In.nib</key>
 		<data>
-		79sEF5Olk+D5oSlLAUgrJMu4M2w=
+		t1JkgjrbZlaL1UUHBNQomS+T2lQ=
 		</data>
 		<key>SummaryReport.storyboardc/Info.plist</key>
 		<data>
@@ -1246,67 +1266,55 @@
 		</data>
 		<key>SummaryReport.storyboardc/SummaryReportViewController.nib</key>
 		<data>
-		0MO1XdHnYLcPvDth+AUwC4ZaClI=
+		MXwTKZSorbnvVhJRqV5fGrFMn2A=
 		</data>
 		<key>SummaryReportPOSMCollectionViewCell.nib</key>
 		<data>
-		8X5RFKjJrzmfRwZzfA1belOxjCE=
+		x5cLu31Gg7lGTKAhZpDjoFdASak=
 		</data>
 		<key>SummaryReportTotalValueCell.nib</key>
 		<data>
-		Lm7BvO6FU550SAXzQKLWwIw2WAs=
+		ndFQpkhYWxYQjS5jF+p+Twovb4Y=
 		</data>
 		<key>SummaryReportVisitInfoCell.nib</key>
 		<data>
-		Uaply1cQ9l8L28XCumS/Cwq+O7Y=
-		</data>
-		<key>Support.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
-		<data>
-		iO6FhGbm7YVpaWc2NBA/7vQahXU=
-		</data>
-		<key>Support.storyboardc/Info.plist</key>
-		<data>
-		Cuss1id2IJOm7nYcNDGEnzc5KOc=
-		</data>
-		<key>Support.storyboardc/SupportViewController.nib</key>
-		<data>
-		4HzGHwRzBmyeh6KG9+xfbtowGFs=
+		fzHg/bDvpv7Z9QihcrQxHufPuk4=
 		</data>
 		<key>TabCollectionViewCell.nib</key>
 		<data>
-		Vln7EtO2WB47ZK2PgsXU79DvK8c=
+		Avrvkpg4YBLI93y9AnU0qz1eVdU=
 		</data>
 		<key>TakePhotosGpsCheckActionCell.nib</key>
 		<data>
-		xTnVgtSslA/wkUnLK7p/IEaoizQ=
+		BTHKOcanrrn3d91zubjRr4hVI+8=
 		</data>
 		<key>TaskDetailsDocumentLinkCell.nib</key>
 		<data>
-		GRJDhNx3Ialff4Sj0U8knH7TZDE=
+		AxNPkNxMDk4H0cPLkJzAVGC0QMc=
 		</data>
 		<key>TaskDetailsScoreCell.nib</key>
 		<data>
-		dWhLRxNTNVWCe2XjWtBQHbS89jY=
+		FI6bwsddM/BkvCkrgNUzAizZP/w=
 		</data>
 		<key>TaskDetailsSelectOptionCell.nib</key>
 		<data>
-		jzkKizuWxUdN+HPrvJdt8T3aJbQ=
+		VEFa9vDk+xN2qNMtT5tMPReffYI=
 		</data>
 		<key>TaskDetailsTaskFooterCell.nib</key>
 		<data>
-		fMgdQomwU05y4voNETu29xhZ/Os=
+		/UiJl/G4QSp/bajE1iL2C1IqHLI=
 		</data>
 		<key>TaskDetailsTaskTitleCell.nib</key>
 		<data>
-		MW/3tDL1qh0pF1sAqDwhbIqiuM4=
+		c92DiOe6kOBKUc51yLfj2aTqKUA=
 		</data>
 		<key>TaskDetailsTextQuestionCell.nib</key>
 		<data>
-		6EDSmOcko5cuoug+r5t63Zz/Ftg=
+		SVlkqPZ7gNe6mMTYkGv63x0Os3A=
 		</data>
 		<key>Tasks.storyboardc/99F-5u-bHX-view-xSR-jH-PZ9.nib</key>
 		<data>
-		IREVhrHYTkvw1Bxy/rWnvSI2yKE=
+		Sn9a6AR5Q0aFKRD8XkHOidNMR4w=
 		</data>
 		<key>Tasks.storyboardc/Info.plist</key>
 		<data>
@@ -1314,11 +1322,11 @@
 		</data>
 		<key>Tasks.storyboardc/TaskDetailsViewController.nib</key>
 		<data>
-		4RWYnofeQtJHwikCJgAGtPDqAU8=
+		2OzZ3y+YRQ0gs0k/zONm2xdzikE=
 		</data>
 		<key>ValidSkuSelect.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		GDRxD8xJnZtB18WgxeHbgtGlQ3A=
+		42BY03gZH5CAvVVqT6souAxqEUc=
 		</data>
 		<key>ValidSkuSelect.storyboardc/Info.plist</key>
 		<data>
@@ -1330,11 +1338,11 @@
 		</data>
 		<key>ValidSkuSelectProductCell.nib</key>
 		<data>
-		AifpC+m+yoHsIF6dnp/dKUZh6cI=
+		fqIBDIp3gCvxCaE4KTqm+PIqNjY=
 		</data>
 		<key>VideoPanoramaPreview.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		B0IEU6lrzlkcfsPc+PncJGkANtk=
+		aEfDYoDCM9FhT5mFUPlP+z7bl7A=
 		</data>
 		<key>VideoPanoramaPreview.storyboardc/Info.plist</key>
 		<data>
@@ -1346,7 +1354,7 @@
 		</data>
 		<key>VisitSummaryReport.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<data>
-		VAGU1kR+xTP+zs5k4D/wnfQHlJs=
+		r2ptr6KOV0+i4cWl4ZyVVffchTI=
 		</data>
 		<key>VisitSummaryReport.storyboardc/Info.plist</key>
 		<data>
@@ -1366,7 +1374,7 @@
 		</data>
 		<key>WebBrowser.storyboardc/WebBrowserViewController.nib</key>
 		<data>
-		ulx+uUQsyM3YDWaR/JGD+SjB8So=
+		G+q9lYJfFxbOFnnOgOThU80qMTw=
 		</data>
 		<key>confetti.json</key>
 		<data>
@@ -1376,7 +1384,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			R8z+mE+TLKmtXmp+tKN+Rs+2fXU=
+			VUl0z7Hd9meWGZGK5+nNtx1VLgA=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1394,7 +1402,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			4wXa2jeMeJb1RXTaN0x7Hy6/hi0=
+			bKDvcwdfgspVGkq9IG7Sgj04EF0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1412,7 +1420,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			MQYK3UMFSBdsG9cQugw9sOVQCAg=
+			NGAj2sonpM3EGoShTRQapHrXjLY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1430,7 +1438,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YPH26WQBdr5rGYcWgWw/OwlOC34=
+			two6ayx/0YsSsNyCXH0eTVTYTSE=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1444,15 +1452,11 @@
 			<key>optional</key>
 			<true/>
 		</dict>
-		<key>realm_swift_privacy.bundle/Info.plist</key>
-		<data>
-		V+RCwKFgS1j66U4k2zfkTh9qbV8=
-		</data>
 		<key>ru.lproj/Localized.strings</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			U42e7pAUY3DYBGVVTtEiNtKDP20=
+			+ZHdHpzIDl0FQUwEjTPzI37pa6A=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1470,7 +1474,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			E82IaJNl6TgrVvzbSTwq+IT3evI=
+			lCl5PY48pdv3GHI7acc+1quwpTM=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1498,7 +1502,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JNHHcILA5c9zvOQQSiZoXfmLwS4B5ivWsIARYS7wgGA=
+			/m9ZGY25EIdZ1x9cDVO315FegVI7l4OZ6pBIWSegcPk=
 			</data>
 		</dict>
 		<key>AbsenceReasonsSelect.storyboardc/Info.plist</key>
@@ -1512,21 +1516,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			B0u+gzE0y8wjhXpcWM8yKrwkpyLyI8hfxVL6MDKqaE8=
+			oHE88ZHzeEVH3XYPay1jFt3656HKZPefRUs4vCVsD7w=
 			</data>
 		</dict>
 		<key>ActiveVisitView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4jwyDIqSHZHrEnxt4Hg6KL0oftPYXyin/dqS9lxZllU=
+			fnyi2e25OF2lGaEC4XuV4tbPZfCx2Eu4rsaUOyss2Ao=
 			</data>
 		</dict>
 		<key>AddPhotoPlaceholderCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			55jfatqljF7gYIrbdU+U2/OD/lcZR5/aBpFdZWH76eU=
+			3v7eApg60rt0ZFWAhXPc22x+IwyXpHU63BgP881kAGs=
 			</data>
 		</dict>
 		<key>AppDocs.storyboardc/AppDocsViewController.nib</key>
@@ -1540,7 +1544,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1KPqGWdCVBt/mLG0Ga4BsYs5+WR31wEV4Qep/ze7/p0=
+			D14JS63B/fq+jnWELJplptdzXlXPGuhX4HWlsO40k4I=
 			</data>
 		</dict>
 		<key>AppDocs.storyboardc/Info.plist</key>
@@ -1554,14 +1558,56 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WJ7SryVqLC9zQsRnKHnL4fo30Dgm7N4fk8XQFfb7q1o=
+			H5guyXLP5PEes7owrsw32p/AaRhxy43ggbKE417kCns=
+			</data>
+		</dict>
+		<key>AppInfo.storyboardc/AppInfoViewController.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Vv0w0NyIeF//wYwvZp1pRcHFbLY/WVjMJ36PfsyJvzM=
+			</data>
+		</dict>
+		<key>AppInfo.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			hGWGbsBFuYixZQKLL/MYwJQIlGpUWZdUBQns1xO0n9w=
+			</data>
+		</dict>
+		<key>AppInfo.storyboardc/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			72ib3Qjb0vcwhi0ep/n765g2sLc1Ca53tWerNrcysx0=
+			</data>
+		</dict>
+		<key>AppSettings.storyboardc/AppSettingsViewController.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			2mSnjRVOgNleIdey3jDr/Qm/+uSDkf4qhtnQ7Xj6/bk=
+			</data>
+		</dict>
+		<key>AppSettings.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			mHJVXSy1dYLXCf9itiqWu+GL1uzW2y3pKOKt0SlM3hI=
+			</data>
+		</dict>
+		<key>AppSettings.storyboardc/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			NLsUrC5QnTd4gTSpkK/nrThBEuB20Em5wqFuGEMDtZA=
 			</data>
 		</dict>
 		<key>Assets.car</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Qp6vz1Ob4LYL+jPNn5Oum+FnceExSUTd6WX8rD7CB38=
+			IyB77kHFHfphcXu+zs1+09mg/FgI40aYOVHIUmsGC1c=
 			</data>
 		</dict>
 		<key>AssortmentMatrixDetails.storyboardc/AssortmentMatrixDetailsViewController.nib</key>
@@ -1575,7 +1621,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LtMHOk1IYPeszyjZH2U3UhuGenCyhTMrJgL4E84vv/E=
+			xbgjdtmul2Txn7qIEaSaauy0Qubjdk3O1DitB357UME=
 			</data>
 		</dict>
 		<key>AssortmentMatrixDetails.storyboardc/Info.plist</key>
@@ -1589,21 +1635,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5673vaoyw1Pk3Z+QIlYyr7XOBdgq40e9a2eLAMk5isk=
+			XKO1B2Rj5Bu3ArTexQGFEe61KtdjasKhd+uPbXFwgr0=
 			</data>
 		</dict>
 		<key>AssortmentMatrixDetailsProductCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AjIOomlh+1Cp8bZyngfS9gb9NkYBKd00Ov0fEAiHzUs=
+			4Ny3O+jWz8V+A6lIgCQ+MSfv/215ANCOLWq4IcCCOQk=
 			</data>
 		</dict>
 		<key>AssortmentMatrixDetailsTotalCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1aY2/GowFDSZktm9nVbUSs7t8hemnXVpP8UnVS/s+54=
+			Yevr5bY0usgzbEXm7vDH4pXuJaSn7VYj8IdYSpa3Ufg=
 			</data>
 		</dict>
 		<key>AssortmentMatrixList.storyboardc/AssortmentMatrixListViewController.nib</key>
@@ -1617,7 +1663,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LtMHOk1IYPeszyjZH2U3UhuGenCyhTMrJgL4E84vv/E=
+			xbgjdtmul2Txn7qIEaSaauy0Qubjdk3O1DitB357UME=
 			</data>
 		</dict>
 		<key>AssortmentMatrixList.storyboardc/Info.plist</key>
@@ -1631,14 +1677,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ePX/jUBymvW3v33M+1xviArsUxKKDLC4KhZ6eby0dI4=
+			TkUUNSmTMMGxdC6lfb+8iafhaBnGrLvlZDIcqEf1/S8=
 			</data>
 		</dict>
 		<key>BarCode.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5n1Ymw5t5ge7qGbaHMppn5DnwymoHYPzTGY/fEwrTfQ=
+			ZRW2zHNQd6Bq4eaLbMx+ejQXSrPT747C+12kYe+k3Ig=
 			</data>
 		</dict>
 		<key>BarCode.storyboardc/BarCodeViewController.nib</key>
@@ -1659,7 +1705,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6kopq8v2OOp04KcW+YVJB42cbNaD3am3dBmyYvfTl8E=
+			AoJoFM3LPx7qXG1hYvoP9fya4nmvXulfmbyw/u82JaE=
 			</data>
 		</dict>
 		<key>BarcodeScanner.storyboardc/BarcodeScannerViewController.nib</key>
@@ -1694,42 +1740,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2XqbmTBU0VkLd9vFbGulMmchU01AZiU/Sp18M6KJdCY=
+			KE0ryQcOSAJYfLfok7wqNLc6nTelNkIeSOmlaS4BiDY=
 			</data>
 		</dict>
 		<key>BottomActionSheetCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+jFtzcGEtXdb++RYVUIshT7MpAv2+u5JNAMx4nqA7Fk=
+			qqWViHxofwsbTIEHar0hEaPMLWAbTyeIQT3y0VZSRLA=
 			</data>
 		</dict>
 		<key>BottomActionSheetInformationCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kEhcQMRxnDL4vwSxKRZ0Hs986gZiikosw6WY4u85AL8=
+			1vof0sdeQuo6NUJWs9Ob7AdQl0deAToVuuQX/UwwJXA=
 			</data>
 		</dict>
 		<key>BottomActionSheetTextFieldCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aaHETrcPcy1Fdl7GL/XSIMMxkoH32cBKJtbzMbhcxVA=
+			qMdwikTqY2EgxlQAymm5/yLq4u6Utl5F8SfvFGRxcXc=
 			</data>
 		</dict>
 		<key>BottomActionSheetTitleCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vTf+R2hjdMm+qRCeT0ssaqqG/wUJ35rd4HUG4dOyURw=
+			QI94Pvu+HkqbUoobZbPofIP6pxSxKKl+FyjJYkzQY4E=
 			</data>
 		</dict>
 		<key>Camera.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0/wejHqPlJNvcoPYH3Yg/tIzal/wcxNnJgVBC4mZpIQ=
+			TW1rTUquta87PvESZV5TL98IqfJHR3mNUAoO+1vD/Vk=
 			</data>
 		</dict>
 		<key>Camera.storyboardc/CameraViewController.nib</key>
@@ -1750,28 +1796,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			AC0tZocTbj3iSCxCy5gJPaaG8LzkVjCL+jkc51oFUeI=
+			2MQmX12pdLDad5hZlUsigLQ6dhiXMTYbvuVU+IIVblk=
 			</data>
 		</dict>
 		<key>CameraTimerView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yqz9WzWcArti4rnhkCcl+eb63bZdAmecsVuZl8gVtts=
+			I0885u1uudB1piG46Lu3VNpZ1J+o7hxpZhEI3fs8I3M=
 			</data>
 		</dict>
 		<key>CaptureGridAndFrameView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zdmVEWmNvzkCnqZAasgdYjwMQHgq5Ywj9EtzpMF9L2E=
+			Q2WEM4W+/zOo5wDpJBGtyJC0bFdNEtikteWC0Vf3vnU=
 			</data>
 		</dict>
 		<key>ClosedGalleryPhotoCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HLQVbl9hHfp0gy5SZyhcC0vsHYZaf47uJmMq8j+5nKQ=
+			w7hirV8BD9yFHzblpoZ0cl7nk3cPabu7Yo9f2XDOjF8=
 			</data>
 		</dict>
 		<key>CropPreview.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
@@ -1799,7 +1845,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/jOQbdBbWUA0qVtUTXRP2PaTSp68HzZuabzta7tMmxM=
+			uwfrwUsaiS1AK9lx3nntqxCKEeeG8NNngMoT9HihZCs=
 			</data>
 		</dict>
 		<key>CurrentVisitDataSync.storyboardc/CurrentVisitDataSyncViewController.nib</key>
@@ -1820,7 +1866,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fXMllKzhh0EGnLFduNzTHb99b9IvjZQ4Uz/LsKi4BNM=
+			ArobGCQzS+Bs3ON/4rv0GAdos81VAyEJtE/QouWHXRs=
 			</data>
 		</dict>
 		<key>DataSync.storyboardc/DataSyncViewController.nib</key>
@@ -1841,49 +1887,49 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IAphOLF14+ZhD1V8XaQZrZ4dwrGzKohDHRz21Pi3BTM=
+			gzjGMhGyVGBj0CHYpzas/rQJgQcDtjTtNb+Bp3UXAbU=
 			</data>
 		</dict>
 		<key>DataSyncLoadingCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/4Rd6g5EdM4iitQEpI5WNua8ldbNS6aV6Aso5Sjh5lU=
+			oY0Po5paQoVOxKjIf9kuh7L/kEv4nLzFFWn2BUcGX/c=
 			</data>
 		</dict>
 		<key>DataSyncStatCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9rEC7iLTv/lI0AOgK8v0Urx+S8hJAITlGjax2GZNlYg=
+			PBHmoDIMeN97aThgt2QhHVK14QVE3bm/LHQ9o+zlgZs=
 			</data>
 		</dict>
 		<key>DataSyncSuccessCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Sn9yuKno+E/ddcVcXjzqQbEwi87HPPDiW2TuhmRNias=
+			BvUWVO7dXRc47SwdTe6IHXr0qPlaf5j32mqYnp3ewdU=
 			</data>
 		</dict>
 		<key>DebugActionCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			c7Gl9imjv7bsvFiS8scIApdA9Tbwugn78jdPKNNfKbo=
+			HKcr7AOuKVQc+oRzCpapf1zJXOMsV4Y2sbcXNKBFbmE=
 			</data>
 		</dict>
 		<key>DebugFeatureCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JpGstwjnbEhFPx7W4kKSzcl92FDp4oxBOave/2Mu1DE=
+			8OUmkImCo/Y2fPhjlQiUTwW/1mfWRS5dp9koVWbQMg0=
 			</data>
 		</dict>
 		<key>DebugFeaturesSettings.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LtMHOk1IYPeszyjZH2U3UhuGenCyhTMrJgL4E84vv/E=
+			xbgjdtmul2Txn7qIEaSaauy0Qubjdk3O1DitB357UME=
 			</data>
 		</dict>
 		<key>DebugFeaturesSettings.storyboardc/DebugFeaturesSettingsViewController.nib</key>
@@ -1904,14 +1950,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+lRrHKIFyhT1MgLXWycRRmXig3jqhVu/1fy5v3Egn+4=
+			MB3GOxNIWYYj1OkbpmDDdhLeh1OHpCiSjBQ/fhqCumI=
 			</data>
 		</dict>
 		<key>EnterComment.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MBwtY7KAT3BzOO52UQKu4Cu5JvGzVJ9BOb+FZn9latU=
+			knaWQ2lkd+cqLd6sZkb1zM7b5m4Dymj3Iqp+4il4pW0=
 			</data>
 		</dict>
 		<key>EnterComment.storyboardc/EnterCommentViewController.nib</key>
@@ -1928,25 +1974,11 @@
 			bRR284wIt9gmxn8Rltx8Uf0Z6UJIqVqexKarhZZoXuM=
 			</data>
 		</dict>
-		<key>FeatureInfoNotificationCell.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			N4wet2orizNoiMJsBze2H8sr/38NCkp7qmp/OGLqKag=
-			</data>
-		</dict>
-		<key>FeatureInfoNotificationView.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			KB25g/T8VRm3F2Qq5QOrgHfwtj8nmsIIhSCjHTptTkA=
-			</data>
-		</dict>
 		<key>FullScreenGallery.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			t8E+sh9961GPR2LYQH/NL4p52pddD7IpnGT9sMA/8Vk=
+			HsflqHVq+nlt62sdLsP1hcmbhmEo2OCGY50jNt+Yblg=
 			</data>
 		</dict>
 		<key>FullScreenGallery.storyboardc/FullScreenGalleryViewController.nib</key>
@@ -1967,35 +1999,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9uAt3w9R9pfvFzjkptp4Pj3OMeBlrtV9bbVfWR1BT3g=
+			87SzIhFHGhfZpMilfJcyE/skymh9/uzIQmUMAc+T+o8=
 			</data>
 		</dict>
 		<key>FullScreenGallerySceneTypeView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+srHuqslElTvc5OAgxkrvNlwtTttzH3YAyQeL90MHFk=
+			EaMYRoMLwrk+bOTJoDjrNKLf6XJV+cqcr19+rCFTNKg=
 			</data>
 		</dict>
 		<key>GalleryPhotoCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5ThXkmbc/Siw+bw7KFa+SXanKhziE2FhC/8mg5q5swE=
+			drInfdYIDYHZLJ1BJTwlD/nTAK9BLtDBkYYhMTniCwU=
 			</data>
 		</dict>
 		<key>GallerySceneCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qU04MA0joFGZ1xTqi6L5TN12xIuR/iCF/B2/IY9ktmg=
+			wxspJawJSkJ5z9qJMG8ydSCDmL7dGY8TePUtjf5ur/8=
 			</data>
 		</dict>
 		<key>GalleryStitchedPhotoCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RFep2KVZUjn3uzlLFRzWQ45HXZzZELkU2+XYSbDvA0w=
+			yK9h65gRLBxdiSqas50FKOnhtKrJQybU1L2t9mLXIUE=
 			</data>
 		</dict>
 		<key>GoogleService-Info-com.ailet.ailetglobal.plist</key>
@@ -2019,11 +2051,11 @@
 			/QDPuOSE90gz93KeQX7pJwKUEsreeuYkzRDbvmF1TYk=
 			</data>
 		</dict>
-		<key>GoogleService-Info-com.ailet.shelfex.plist</key>
+		<key>GoogleService-Info-com.ailet.logista.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			x5BcMzPbA0nD4lOY/Gz95HnXahYIHI3WRO6sDoZH+w4=
+			1LFt47ADM645hUaYA7l/EM+Np4H4FCYyx1eWbJHce2g=
 			</data>
 		</dict>
 		<key>GoogleService-Info-com.intrtl.jedaipro.plist</key>
@@ -2044,7 +2076,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sRS41JPKMv+/7XlDuSqONA5DplvuOcQjPgYBENeSBOo=
+			c/LKEX6sKQbZJmXDOltYUEOPhwKmP/3DIjIgZFiRB5g=
 			</data>
 		</dict>
 		<key>Headers/DefaultRealogramCoordinatesTransformer.h</key>
@@ -2058,21 +2090,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pFiQdt4Q59lmVtEISGMJ3wOKwLJJW/BrhMQp0+maplY=
+			/uN7CLxoOqtFwFlmMo3wIGl3gdQktzEP8UZCfSu+big=
 			</data>
 		</dict>
 		<key>Headers/IrLibSwift-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			g9btQCWpzUl3bk4j0odSlMKnAxKXhtOVW1JbHFfsIZU=
+			3eOKY2YSM7cE2s9/H2bMbdVe+/6pa3GXL0AMYW+jLmM=
 			</data>
 		</dict>
 		<key>Headers/IrLibSwift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			z63iv1xw0K5Kb94hopY2CxspDqCIB/egv1ZtDG+ixkE=
+			VhetQOZ7SEtvDNK6bSb0iB2ubzF/Lw/66j8UcdXDBZI=
 			</data>
 		</dict>
 		<key>Headers/OpenCVImageBlurAnalyzer.h</key>
@@ -2121,7 +2153,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IpdMBe6/M0BkKcWcAsM3IdTQFneONO0bvXwdBQE9N0k=
+			jKb1O+YhF52blY7cY5I/iX4a1yRLjqEYwiQ+dO5CuM4=
 			</data>
 		</dict>
 		<key>HorizontalGallery.storyboardc/HorizontalGalleryViewController.nib</key>
@@ -2142,7 +2174,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kbHzD6fHGy3LEjqifo29+/CZ15Fb4WVEnqdgou3KWuU=
+			BtTUGqImZKHQVwfw6SuaaJkHh9lK/k41lu6uYCCiLvE=
 			</data>
 		</dict>
 		<key>InfoCarousel.storyboardc/Info.plist</key>
@@ -2163,14 +2195,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mKZv1g4XT+uK5lZ6F+yNMJgOjgm++lc1Nble7v0vD5A=
+			ZJjEUymgk0frRaHYtlZgDy3TugMPqttyq/KxiBiwC34=
 			</data>
 		</dict>
 		<key>ManageAppData.storyboardc/8kb-G1-a3M-view-8aQ-Li-1kn.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			uIVIbIm+NGC+G8tMQFkjFEcad0uYeqcCFk6XBvpl4zU=
+			MHZ6LtTzWJIyKw3PEnCXCvCX1KxDkwPN7jNPro6ml6A=
 			</data>
 		</dict>
 		<key>ManageAppData.storyboardc/Info.plist</key>
@@ -2191,112 +2223,112 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fj8ZMpCTZSD+SsBDDDiqZzXOxydtk1mwkCKWItO0g00=
+			1PtoauqGFM8Nd2fTKani82Ahc192S1AX0sWiIsXh7bg=
 			</data>
 		</dict>
 		<key>Modules/IrLibSwift.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			o5qVFplqGFHKcscQVa4GMyOH8FgunUoNlGgINUg6TmU=
+			QeHqolNQdY+WqwxUe1ToaVTDnyDp6/RG7HYOYAn+Bso=
 			</data>
 		</dict>
 		<key>Modules/IrLibSwift.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QAAdX98ygDV/yZ8QC8BZlYI5HnS2A3f0V8xdEPwF6Kg=
+			pBhfCEhICrBdWc9QdfhX3MEBUj/FwD6414960/wvbRs=
 			</data>
 		</dict>
 		<key>Modules/IrLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			m9YSAoJ6ElwUtKhbRFfRKeddgEBX3lLROEKvDKpdOxo=
+			+ZiLoztowrv6jT3puDBMfS3z15Zpo5KnyNBZHt4FmKc=
 			</data>
 		</dict>
 		<key>Modules/IrLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QAAdX98ygDV/yZ8QC8BZlYI5HnS2A3f0V8xdEPwF6Kg=
+			pBhfCEhICrBdWc9QdfhX3MEBUj/FwD6414960/wvbRs=
 			</data>
 		</dict>
 		<key>Modules/IrLibSwift.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HANjFZsx1vLgUqSp+93UA8m+Vru1ZCfYPAQ3cguztrw=
+			v82JUTwL3V/1ONOZv4NGKFqv+z5Er83OqWxXgp33FfA=
 			</data>
 		</dict>
 		<key>Modules/IrLibSwift.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Eopuf9Cn7Tujr9zxzFeyLlJO0s7Cc1oGF8ajho53jdk=
+			fipLhHx71Rk5tZE1t0CrzxQF93I/R8cIWwSF3kEnQfA=
 			</data>
 		</dict>
 		<key>Modules/IrLibSwift.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xiXntCWOY+1t3SL+vLleX5iA7aEmBnXkDQZPRbTTDWI=
+			t/Ew7oXv9unSdEi2PR29ClVcWvgzv73v2RFJpVUCgaQ=
 			</data>
 		</dict>
 		<key>Modules/IrLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GINozIa5X8DrLdSJDhXOM/eJQbuj0fCzeqZwZVXTbvI=
+			+tJlF1RhnMCfVDcOawucuxTnZjCDgDVhnhkgoxsLmO0=
 			</data>
 		</dict>
 		<key>Modules/IrLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xiXntCWOY+1t3SL+vLleX5iA7aEmBnXkDQZPRbTTDWI=
+			t/Ew7oXv9unSdEi2PR29ClVcWvgzv73v2RFJpVUCgaQ=
 			</data>
 		</dict>
 		<key>Modules/IrLibSwift.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AK0Y06lGiUtQHOp2C1kQg4GCdjC2zVMFAPyqVmAYw8A=
+			Ie+DJp2VA3D49tYfQp4GlivVezjrQh0SyIj1eJmhRrs=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JLecyBmKjvpFpA/UGAwqN4UQnMZz8TRLwfEGfj3sHv0=
+			z/eODHfb6GHiFBYg/AUI93MkayMTF3ESX9MaD5wBUxs=
 			</data>
 		</dict>
 		<key>OOSCategoryTableHeaderView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YHqn77WmAQbT1OZJCw1d/dJtzabPfod3JpKuatqcbU8=
+			XB7VwbKYwle6zSnTuE/ym2dS7V8oKPQUt0+hKGiP6Kg=
 			</data>
 		</dict>
 		<key>OOSForRetailerInfoHeadersCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WTZoIohUnLoy+oFal6B8Wy/sTEK2VF7/pC+6zGfW5MM=
+			c0HlANyyuxikxqIH/2gxWO3PZn0j/tAVx0pw7Sb6xDw=
 			</data>
 		</dict>
 		<key>OOSForRetailerProductCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lKR0pO40OEt16B10gOQe0hn1zP7oVMQIBCLDvQ6376s=
+			pAFn0dpzcbH+vNLzWDJZawriILITcPqOMMrEX6eSnP0=
 			</data>
 		</dict>
 		<key>OOSForRetailerProductViewer.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LtMHOk1IYPeszyjZH2U3UhuGenCyhTMrJgL4E84vv/E=
+			xbgjdtmul2Txn7qIEaSaauy0Qubjdk3O1DitB357UME=
 			</data>
 		</dict>
 		<key>OOSForRetailerProductViewer.storyboardc/Info.plist</key>
@@ -2317,7 +2349,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+ZaXUnUDpqEx4/6TjC8t7uJjVCK+zpsHPaILgb3wlGM=
+			vHVQqE3XgnRzVd6er6F0kYYae6+VmKytirxnID2NlXg=
 			</data>
 		</dict>
 		<key>OOSForRetailerReport.storyboardc/Info.plist</key>
@@ -2338,21 +2370,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			F7J6D6OsVGCFKzolJm6KRBwUqfR/e+tXlbWuhK9a9Jo=
+			gbHVHaaKzwvTdWm3MDeB4tEAbIrrFM4DsxFXBu3zgok=
 			</data>
 		</dict>
 		<key>OOSProductTableViewCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0p9pymLMKzss/gS/U1F45rIlEevPP/ocZ1Mk2yryW84=
+			Tlqou7p3eZ0p5uMOaXy/TSDGkSRYesaXq4F7iANrmH8=
 			</data>
 		</dict>
 		<key>OOSReport.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IO9p8CBdNmnVPt8b97+NRbIvuKmUktCboaHSlrS7nsc=
+			/7TNRw4hZaotsNbAIP4gRy4baaihCsksw9E/+XyX/s0=
 			</data>
 		</dict>
 		<key>OOSReport.storyboardc/Info.plist</key>
@@ -2373,35 +2405,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			b9t1KBeCh0D3ytHY2938I9PBePZAynoNvXHrrjIKZ2Q=
+			rGzLy82GECebmAizYrD/1ZxFKGFKdbPdfMXfP6Ls/pY=
 			</data>
 		</dict>
 		<key>OSACategoryTableHeaderView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qMqUmRuyuYnoezPFTetccugohz54Hg/6TFAvtYahTsk=
+			wvky+yv4eFkMldul09to9kqlCORwv5UAkMH3nltUlsY=
 			</data>
 		</dict>
 		<key>OSAHeadersTableViewCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XOCFcteriKO315koaGA0akQE5vHF4Z9izUor59CwO20=
+			ffu8T7tDyFrlLbgkGAATm0ydReSDUvxkscEwed8/r2o=
 			</data>
 		</dict>
 		<key>OSAProductTableViewCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FNKbmedwWMfTmMuWfAadfMnxLcxDSuKGbYK8BMN1Bs8=
+			t/JTK2Hc7UCZ2YHxTSRZRspAUnAIoxnifsZ7vvAkY5I=
 			</data>
 		</dict>
 		<key>OSAReport.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ggMt7ZG8UFhscwGEYH9wVoyGsWcjvoLV007AmZ6CvZM=
+			/a5Gv7Ynihoyw1LMMOqgBILAk3UNI1QLWD/9VZEKWyg=
 			</data>
 		</dict>
 		<key>OSAReport.storyboardc/Info.plist</key>
@@ -2422,7 +2454,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LtMHOk1IYPeszyjZH2U3UhuGenCyhTMrJgL4E84vv/E=
+			xbgjdtmul2Txn7qIEaSaauy0Qubjdk3O1DitB357UME=
 			</data>
 		</dict>
 		<key>POSMItemViewer.storyboardc/Info.plist</key>
@@ -2443,7 +2475,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LtMHOk1IYPeszyjZH2U3UhuGenCyhTMrJgL4E84vv/E=
+			xbgjdtmul2Txn7qIEaSaauy0Qubjdk3O1DitB357UME=
 			</data>
 		</dict>
 		<key>POSMMetricSelect.storyboardc/Info.plist</key>
@@ -2464,14 +2496,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nn4bWpre+hbY/r3I4Y9Kh+hqm/f7stHAGOVECyENV/Q=
+			pnabDTLuuICXJ3Bq5l48bUQ73SAZMs2+XK/HvMPXrTA=
 			</data>
 		</dict>
 		<key>POSMReport.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NU8NdLL+K+ztyodVXlvuC2Al+r6+5PJSAHiEHyooag4=
+			s3ZhAEbosrFYASxxsRjg8ptNcNkSP0YZ1Ac82/Do4Ek=
 			</data>
 		</dict>
 		<key>POSMReport.storyboardc/Info.plist</key>
@@ -2492,14 +2524,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VDvbx6evauX+NjdV9tIBjJSW+eoEYOJXHMiSmHowE6Y=
+			KXbPSNF+FMdRvVHdgCr8hPWsk4YgCHz5pOIvhM1uvDg=
 			</data>
 		</dict>
 		<key>PadCamera.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YNzz8wLKw4jsCIl0CPvo0GzWgdw1eWF+dwEPNgQl5jQ=
+			DosQQhEkc+ifxreAW/8e6D6yXH4SgK67wicknFDEySw=
 			</data>
 		</dict>
 		<key>PadCamera.storyboardc/Info.plist</key>
@@ -2513,14 +2545,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rMY/Q7s2baqEEuHnJkQQEmLrT0xSRf/FG6Wu4KVPoeE=
+			Y6AiTa+lwFDxll+3HSUGAiYPGBzeDYE+HUxQwZDea98=
 			</data>
 		</dict>
 		<key>PanoramaPreview.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1t0Ge69x+16Y20yWhMPbBnt0eKHrEtO75RBiHChtkvs=
+			jqEOPDbpdU+YUXvrXdZrTBS8b/7m4XRCE3iJtyeVt8U=
 			</data>
 		</dict>
 		<key>PanoramaPreview.storyboardc/Info.plist</key>
@@ -2541,7 +2573,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			p4s8SGvZU8qzmT9fgmHXd/gMzDddMUaDjMdI8nnSpq4=
+			CaByokdjFXQcjjtB38nIMgE51koUd24s1wYylp0vddg=
 			</data>
 		</dict>
 		<key>PhotoBrowse.storyboardc/Info.plist</key>
@@ -2562,7 +2594,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			moXju1jwvrFmojbAwSCcbIHtslFOzuvHRk4vHb8Mskg=
+			XRLVtUFdiWFsdt0vQ9LVH9SUs5FXrJXyhc8uiYw+VZE=
 			</data>
 		</dict>
 		<key>PhotoBrowseCrop.storyboardc/Info.plist</key>
@@ -2583,14 +2615,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			M0laC15v5T0w8EMWV71ZuHFvDUGST904W6T9wDsud6Y=
+			jwB0vwlIcv9tSis+k+biVUxYixI6GM4LX4aHktwREc4=
 			</data>
 		</dict>
 		<key>PhotoErrorView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			o+PWPXzo8sVdddjmjl1nRMEz+rNAqPg/MBXNHI2tFzw=
+			45yCOY6+XIXZRaxYQMOd37ODkLH+3ZYWJSrcZeBJ6hE=
 			</data>
 		</dict>
 		<key>PhotoPreview.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
@@ -2618,7 +2650,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LtMHOk1IYPeszyjZH2U3UhuGenCyhTMrJgL4E84vv/E=
+			xbgjdtmul2Txn7qIEaSaauy0Qubjdk3O1DitB357UME=
 			</data>
 		</dict>
 		<key>PlanogramDetails.storyboardc/Info.plist</key>
@@ -2639,35 +2671,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yf8dOsk6vz39lykavkp4ZdYQjnsNyoY5p84EsaYADd0=
+			J/xGDeKmbfS5sNY+hIeO/ck+w+ICRjRu9b5t59lDawc=
 			</data>
 		</dict>
 		<key>PlanogramDetailsSceneTypesCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZTpphtdq7VuHXWr37t6wf5RNRagrKB3gDxhtUTnBdfg=
+			T4aPCaANVxyi1vvJBIQqQMCseeLipnmvNJxv5/JvzSM=
 			</data>
 		</dict>
 		<key>PlanogramDetailsStatsCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			x0/IjwcNXhDkt4ZVushfpUF/ZwISOIZ30v/R913M/DI=
+			Yje8VS9XLcaPJU5xg9ocyAgeoxmDWLTxIc+2a2h9Yys=
 			</data>
 		</dict>
 		<key>PlanogramErrorCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			83Z961NAkRrfYh1LmLy+ETosj1OU5dACJgZoIUzIMQE=
+			ByIOByhkflYgNi62zXoiJM/GPBRNVsrPSpN6P6IthQs=
 			</data>
 		</dict>
 		<key>PlanogramErrorDetails.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LtMHOk1IYPeszyjZH2U3UhuGenCyhTMrJgL4E84vv/E=
+			xbgjdtmul2Txn7qIEaSaauy0Qubjdk3O1DitB357UME=
 			</data>
 		</dict>
 		<key>PlanogramErrorDetails.storyboardc/Info.plist</key>
@@ -2688,28 +2720,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qA21GyOFjJS1wSihPpCf330qvPegzfBowka1htlL27E=
+			cJ3ifImsKB+p1ER01OuWC4qBtHYSndPGVndV/ejTyUo=
 			</data>
 		</dict>
 		<key>PriceExecutionIncorectPriceFilterCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HA0JVzEEv8aGPbtEVncJCcSqvaooA6hsiafImoYsIwE=
+			sEIwelVi3sayBEMTrnhTenmaGKzp2/XL8X8JiX4tDlg=
 			</data>
 		</dict>
 		<key>PriceExecutionProductCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/mIUK6SgEk9sDHgdajax+qSCnbBpXMWYYlko+bHic4o=
+			1vMBEo9Jjnt2DfQG+NZsjcxINZMFzqi3abf+cCLoVek=
 			</data>
 		</dict>
 		<key>PriceExecutionReport.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RUCznCTGjIqnD7MvioZ4D9QxcFVzX6Neiis5DgrmQk8=
+			d59S7e/mzV0eNNFT7zTOKzWOWtCvL0RNi3uohIMNMsQ=
 			</data>
 		</dict>
 		<key>PriceExecutionReport.storyboardc/Info.plist</key>
@@ -2723,14 +2755,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GXva+3juJxeMI2q6dTH1YY+Ib3MH+33bojraicxZ4ak=
+			T9Md35raITgaE747tnEqudrKqIHrIGas7ZpoLJR9YyY=
 			</data>
 		</dict>
 		<key>Product.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+eLwhEtJA3lL8gD0rveG3v5UBIV23Y1yOlhjzgGp5uc=
+			+88xOWoFhphhjF/g4p4TT8tMpckc3Lcaer5qRmNwWBE=
 			</data>
 		</dict>
 		<key>Product.storyboardc/Info.plist</key>
@@ -2751,35 +2783,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PRoeOOMUrkGNJWsOl7oNAnDiqYq3jzQIGruWBSZo0MA=
+			U5x9pmIAA5iygNnTxpjMbNeixZmY1RDHEsRXBALKHTU=
 			</data>
 		</dict>
 		<key>ProductControlsCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			POXRivsPeOp3iDfhZ7ogCDK7Z1e5VYzTKd8H386+GTk=
+			AXx5KX1Fh2S0bzAm7Bg6Iaqwbq5lLZsteO4ageEP6VQ=
 			</data>
 		</dict>
 		<key>ProductFactCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KTqa3v+zkfP55QUglrYnDNklTnfSKyd8aIJjY/LR0Ko=
+			mMR1PKOmbJIqRqx3hFX+VWhibKctEdWIe1A4LpVsgLU=
 			</data>
 		</dict>
 		<key>ProductImageCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MATcDpwOlR5u/40Z2yks2xyneBIbwvbyc0aMVtblyUg=
+			vHUypHW+9JQ9NTW7bMTDGgssPjEmwEKmlbGj6xq8U4k=
 			</data>
 		</dict>
 		<key>ProductImageViewer.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			66XXSQ8KAbg+6jiUx2vHpjb/jf0cRRFciTvRXPI9yq0=
+			qgYLJcX25OUqXG98WBO3tb7qDHn8P3s/biCyaoyQlkc=
 			</data>
 		</dict>
 		<key>ProductImageViewer.storyboardc/Info.plist</key>
@@ -2800,49 +2832,49 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QrYVsST3VSfzpN9+dB1BaJIwKqnrdNg0yYM5o/lg0CQ=
+			kiZ9L6IGkGkBZcYCpqblcpIFtIeIQsMG1GzJtg1NiHI=
 			</data>
 		</dict>
 		<key>ProductOOSForRetailerInfoCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kTjJbeBOGnrwRgK7bsqANfHGNMvpIK9FT8LI8/KdaYw=
+			xkGZ1XJGsWydLd+I24qBLLZBkucHiVff2BRypftSO+M=
 			</data>
 		</dict>
 		<key>ProductPlanCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			saE5YCvFVTkPkjk+hUOpEp+Hov2MOqNHpW6f1o89O30=
+			UxO1s/2nUr0kLNmihXaJ1kNWfFPlcji2GWovVHjWZmU=
 			</data>
 		</dict>
 		<key>ProductPriceRangeCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WACHFQM4GfOdmUDFEcW3MSSN7VxnRWGkmRJ0wsTB/dM=
+			03LQbrAoowcSVfmatTMWpZzrKY9EA7VVWb9LR8701ck=
 			</data>
 		</dict>
 		<key>ProductShowPhotoCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Qtu/+DZNEQWtu4rgNFvBIlaJiDLjq1IByIEQ11zm+ow=
+			SNUG16c3Ckfw8GWZ3y215J0Qt9baTghrZo242WpOMnI=
 			</data>
 		</dict>
 		<key>ProductTitleCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/nqAViqGNjW6hGTt7UUu0iEROaSVYeFjOPmroeWm9zY=
+			09PUk+sBwwZPQoBpBB/kUrtNkgWi4xMRjaTDmi4WzyI=
 			</data>
 		</dict>
 		<key>ProductViewer.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2dg8GOaKptO9jcQlP5KsUjfz/IrU1xs91BI6zPGFoIA=
+			/7aUCoMciXJEfmAJEfAWJaOTl5tpYJ67zS/kgsypvaU=
 			</data>
 		</dict>
 		<key>ProductViewer.storyboardc/Info.plist</key>
@@ -2863,14 +2895,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			D+W7VxsiAPSbXGJcro61VgdVGxkJi0nzXfYzPx9ZLIo=
+			UDlLz5SByECGdJN3kRA3gVkqk6V0Ro779uQ/o1yU/4E=
 			</data>
 		</dict>
 		<key>RealogramDetails.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			32UfKFBbItmbRK7ABseR02Pe3PKtNaA9YIjFXZwDiI8=
+			FUwEIQPLVa19UsbGJx+jIq14VF89ghpF3h4m7Feeg5Q=
 			</data>
 		</dict>
 		<key>RealogramDetails.storyboardc/Info.plist</key>
@@ -2891,28 +2923,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WyinpVKXgElxLtMH/Jt/jx1SaQts/dF3G5zkgEn+MHs=
+			sBQwXC2RqY5y0E01AsKdU7HaXOO8yEeEDarCJ7oLr1I=
 			</data>
 		</dict>
 		<key>ReasonCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vHr85XGuple0++KqIh7lMoEvitqEJ3eBimYCGPlwYLs=
+			yXDO9NRUUSLjJMyMS2OCQpddtSpkeunF0jQKwAkz78g=
 			</data>
 		</dict>
 		<key>ReportBrandTableViewCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WAo32Hi6CsFRfP8xZK1IznU4Iz+Gqc0sgn9QO3teoHg=
+			iepMHd7yUH5grsDX+05gE6M7GkMV2z6sPiFAJqpLjCM=
 			</data>
 		</dict>
 		<key>ReportFilterSelect.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IDa81fv94xsWh2WyoAmpFT4lYgCjI7krNTiR0K0Hgto=
+			5IaK+tbp95sIeaBlH1p8YGu652lqKCvz1tZZ9Aw1dsg=
 			</data>
 		</dict>
 		<key>ReportFilterSelect.storyboardc/Info.plist</key>
@@ -2933,21 +2965,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			K3L4nWI25kovDZSiNvpqIOYeVzUysrrxsrylWwWMLfU=
+			w06h5PV3Hz6taoqlWmTYNtGFgqfeWqTf+MjsA/0RiPg=
 			</data>
 		</dict>
 		<key>ReportFilterValues.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KEx6RcC8F5qySVY8qxGb2bTWidzMSXmwnWc5HmDzMhI=
+			KxQfUuVpxMMUUEUx0L0BCe5pOiVkhyaRmzWfp1doFVk=
 			</data>
 		</dict>
 		<key>ReportFilterValues.storyboardc/DIt-eD-0gP-view-mEI-qQ-glM.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ulssmcadHUyVGGMFSY8MvFnIRDyclf6sky8rBTeTdJY=
+			lyvhh4vSv4SkMBaTv09BI6MwAJrdVCMZVjsgrli8m/E=
 			</data>
 		</dict>
 		<key>ReportFilterValues.storyboardc/FullScreenReportFilterValuesViewController.nib</key>
@@ -2975,7 +3007,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zuhFpNhvHvu+q2EtsAKoGaaxcAssD+dylr3jQU102IA=
+			mnwYQJC5XickLRfRzzSWPPQplHugCtOZY37RJf1pfMY=
 			</data>
 		</dict>
 		<key>ReportFilters.storyboardc/Info.plist</key>
@@ -2996,7 +3028,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0P6gGlSkfpu+/QX8vr19QCWbB1mtxNH1w5qiFLFz4uI=
+			YisDFiHmLCnl/5FyqVGYWzvktX9IF2CS1zFmljb5zIQ=
 			</data>
 		</dict>
 		<key>ReportSwitchHeader.storyboardc/Info.plist</key>
@@ -3010,7 +3042,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OfYuEt7fkC8WDz8A4BG0FKd8eBF3dbAR2G3OyGI0WaM=
+			Mlz5YLiUPNJcd/FovIqsSOz5lfOc/eqcxhneSbws0F0=
 			</data>
 		</dict>
 		<key>ReportSwitcher.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
@@ -3038,7 +3070,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KkC6jgWQxxIgvWX8iyst8XSqBd3CfmSB1EFzZ9ZjIGQ=
+			oRS+GMl4hHj/J8s7sbVBJGV+34pm32cm0hIU/rTU0kQ=
 			</data>
 		</dict>
 		<key>ReshootPhotoPreview.storyboardc/Info.plist</key>
@@ -3059,35 +3091,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2muY+/Kx00t7HKQsA9X7pIgvIF2eYJCwe6fUMLuFQfM=
+			2IO4jg5/jby+yWnhhAIsXD0Gwos8TDXYSJy1Z4HZACM=
 			</data>
 		</dict>
 		<key>RetailTaskActionKPISwitchCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			woFsLCFZQQ6gyQ+QiJKli4d2+X4VghlY/ffrNHKTlgA=
+			HfiUr0zADwVwlZ/vr/l4wgLG0lU2LwHdQtgVocIo7BM=
 			</data>
 		</dict>
 		<key>RetailTaskActionSceneTypesCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5IqkXrWCxCiQau7iFutMXHPFG1ibeFp7MzI+GCYr0ec=
+			8vCYbRqV4vQPZiCQsYWxgvIghYhV6PHaSyGKp1G41a8=
 			</data>
 		</dict>
 		<key>RetailTaskActionTimerCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LQwLyVQAqQE1mhnN1rKE0SZwdSzFmVK6gee60aS0CRQ=
+			NMl78sswNIzGCk0dwrhYFyvUGA/aSqXZYoj97vsZ7hM=
 			</data>
 		</dict>
 		<key>RetailTaskAnketAction.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EYnEIFLQ3gmVktiHoaHlUXVyN2/poyHFpK91CH88ooo=
+			9voOeARQzm/jGQ+nYe1JVmuhJtTUBxaPVx6d31MyLi8=
 			</data>
 		</dict>
 		<key>RetailTaskAnketAction.storyboardc/Info.plist</key>
@@ -3108,14 +3140,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+Vc4PL7WQS7V7skweZz7bTB3QZqPZ4414QuFRMXPZXc=
+			vAIHVRmZD8te7xBsmRfUTpnkjHXdGPL2TqGiPimfTQs=
 			</data>
 		</dict>
 		<key>RetailTaskComment.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BczYSPLHpZeya3DJ7oE7m8ojwj02qAlYdVt9wL5+c8k=
+			dEMFwAYMqL1SPs4oxY9J+rtCYKC1ZH60ph1IBWnF9yw=
 			</data>
 		</dict>
 		<key>RetailTaskComment.storyboardc/Info.plist</key>
@@ -3129,21 +3161,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+0qXrZR7s5pDjXX/0plQbq8Ws7nhY/QLp88tUYmsUMQ=
+			l4AutFyOZstoRotdAhtmhiW0T+fTcqVTkh35UWLrjkU=
 			</data>
 		</dict>
 		<key>RetailTaskCommentCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NSHV8E7maDrNYig0RhpFIgyI41Hv0thkYcp364TClfY=
+			ileYyRmUI4+CNPtNCYgSdStzemNvvx8mshNIlyaP5oU=
 			</data>
 		</dict>
 		<key>RetailTaskDetail.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			i4Zft8yI2G/KdxBetZ1vuyejokwZF7ibCSBgC10AHuE=
+			z2IHm3euESzWZkypS/d3CQ2uDWzBRfUOwxH6wAUgGXg=
 			</data>
 		</dict>
 		<key>RetailTaskDetail.storyboardc/Info.plist</key>
@@ -3157,42 +3189,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aviKXWkb1IHvg6SpRC59BkL9MC3tMqadBN9UWeJ/bz0=
+			TJTI2hPGqRWMkXAb42Ux3n+g/68CGFxLJk0QGj2l9vE=
 			</data>
 		</dict>
 		<key>RetailTaskImageGalleryCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VSyvBYudyM2ok2Z8W7ebKKrA4EyKmyCw3gkOVCnOZyc=
+			KKaWZAFBmZfWzJV7x56lMnU6kroDfwEQuCNxW6AesB8=
 			</data>
 		</dict>
 		<key>RetailTaskInfoCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0qmM8G7UmGds7aNkuKKy3SdBtdHqMnwoCCo/JWImCM4=
+			fW61h5DrkE/mkbajhkJGzeACh2YaiH69D/H9fEEAwwo=
 			</data>
 		</dict>
 		<key>RetailTaskIterationCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5Z/IXhHszj2kY17KUDwss6pA4csFSJzK6QVslyptvow=
+			vifKbpa5uT5i/OMFXV06S5lvUjsGCHRLvJs7+Hdlu60=
 			</data>
 		</dict>
 		<key>RetailTaskMaxScoreCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PdAyWdid4aEQA4Qxxt7Jymc2vBt5E6x9mvs4gMekBs8=
+			iDgLi+ImCkiuL3xpxK5EvpJRsU0wsjPYUjeBLN+nlWI=
 			</data>
 		</dict>
 		<key>RetailTaskShelfAuditAction.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			frwUoRxRszsi7R8NeQkP6ScnG08RMjirSuN1ZeM2AWk=
+			dHEy1KC7g8wxyyuO2KPcnWbJX64JaZJWBv3U4i2PFEI=
 			</data>
 		</dict>
 		<key>RetailTaskShelfAuditAction.storyboardc/Info.plist</key>
@@ -3213,7 +3245,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			b4jqYvqiw5AwbPk0DkBa9QOFlJPeqCUOKwTOJ7ekSQc=
+			rTJSkfrNEIUG56K6wYqRobJSfR50EyoaKZVcy5q6gOo=
 			</data>
 		</dict>
 		<key>RetailTasks.storyboardc/Info.plist</key>
@@ -3234,56 +3266,56 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qajNeWAghndNL7IJ57yM28JiZqSe8Hm/Y6kGZx2JUv0=
+			tVdxJkizeKmXd97oXaxsMA/9mKUcVAVxSbzVhxmA9dI=
 			</data>
 		</dict>
 		<key>RouteStoreTableViewCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IGip3AvlsukFu+YYN73I5u3xQuRQTEfM1+JLf1VDnSo=
+			9ZmdDRqBPsKdOfHiCKjqjwemr82YQFSs+A9mjNJNVqk=
 			</data>
 		</dict>
 		<key>SOSBrandCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y4A0YLEQZq6TeI1SB3+tpGeTMSpm9E4SKnVM3xrbeSs=
+			6/eLV4cb0k9stjXHoB3sZJnmNyruB/sAtrn74Fyvyps=
 			</data>
 		</dict>
 		<key>SOSCategoryCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qY6vE38/+Y5nJ+bjhMOQfxPdzpY7n5MQaQi0xLdvQeE=
+			NRhuv8fOo9MlrQ4hhR9NX/uKbe6PPu1nWQW6yioFOzU=
 			</data>
 		</dict>
 		<key>SOSFooterCollectionReusableView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zT6BpWMOnpq+cZGfyVtdrHd+78EglOUyd99Zxfn4n0M=
+			1cPdGlX78jPVubyLfddj0zkr0BXFo6LKAJSqOnDVptk=
 			</data>
 		</dict>
 		<key>SOSHeaderCollectionReusableView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bPKHz69EL+Y9RgXLaRALwWlRvJMig31pZoER4IbKiPU=
+			BDDcnkpH9YxNkHl21j6Z9B0yakkf+sdhCC37S8VPjEU=
 			</data>
 		</dict>
 		<key>SOSMacroCategoryCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sU8M7hz2SkH8ANr9B8HuvFxaCZ568tvBPdegJJDiP6w=
+			QWWjHxdrV/U7iPoMKNVieNCCUCC4ZmyZmzWorhAwNXM=
 			</data>
 		</dict>
 		<key>SOSReportListCollectionViewCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			atV8sJfSryKaaTrNO+EgfLGBxH9mvMZ5QXfvyUz0gxY=
+			i+caoOwekgweOeMA3LjGl4fefLdWPakJJoM13E735VM=
 			</data>
 		</dict>
 		<key>SceneActionSheet.storyboardc/Info.plist</key>
@@ -3304,49 +3336,49 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8kAkx3xnYqNlOVHJsaO+KbrzsdHZ2YX1Ey6N5rGuh3c=
+			67l+vIobhLqGMVRyUdxbh0b0aHemkavP/EG+6AHtdX0=
 			</data>
 		</dict>
 		<key>SceneActionSheetActionCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LQ6e2qzLywATfOMWZyHtmGte2Tox+qBnRlM9TD4Dx9I=
+			NbRLh6xxr0eY7QkFnhp0AAKNlD38n+KcQxGUIX0L+Wc=
 			</data>
 		</dict>
 		<key>SceneActionSheetDeleteCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9HPppeswa+2gBkmDU6AKAdn5rfagCZv+mYSCnnT1HSo=
+			ieIVI/Ur00MYHdOyMky7mBxxcFU54NnQtG3Y+RsZ8b0=
 			</data>
 		</dict>
 		<key>SceneActionSheetTitleCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7jdWPjht62NH0wHF06XF/sWlSNENoTlmgiwpzv/LDsc=
+			aTRnVVikmgyIZp+1Y4UWEuLarc8no40sTQph/lWQvzk=
 			</data>
 		</dict>
 		<key>SceneTypeCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HNLC3qoJHZOHffHrypmaH6dW+yzY7NiEL1+EL4RjdcA=
+			WxTMibru3LVkKhYqe8uBRU7UhPT92liiUVNMWC7722U=
 			</data>
 		</dict>
 		<key>SceneTypeSectionTitle.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4ErcxZlNEjUXe8Dc0TSgxMI6WGO8mOhliuCQhZhAoAs=
+			CseG6gtjt2VfvlG/Xg8jlABobfgyvW8FnNES7S/fMCw=
 			</data>
 		</dict>
 		<key>SceneTypeSelect.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xpYAPN29haeoq3Y7XFergryIzbMaEiwpo4OdC35yS60=
+			UCcKRoafbTByAmEHK2dPca27DlvC6MwJpkOoy1S5zpg=
 			</data>
 		</dict>
 		<key>SceneTypeSelect.storyboardc/Info.plist</key>
@@ -3367,21 +3399,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KJmy+mI0Og7CVQyA/mfWJw7kBeTfVAM2BV4t+7s+jjI=
+			6vc70B6FPClCx80kS8XOfRvqgL4s3bmBIunHskdGQyE=
 			</data>
 		</dict>
 		<key>SelectedSceneTypeTitleCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JOF9qk18040MBN/WBv+kVc+6MWR2/7h7ZxlDgtLL5Vk=
+			thTE4ysT1ufL09qnwQJVPDvdpIE+QD4QenPc/lSCa9U=
 			</data>
 		</dict>
 		<key>SendPhotosProgress-iPad.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			e9GkB0oQLbrtaLKeglYu43r52bXQnNL5lev7keDaUFs=
+			+Wkp+0NNJonq7W89L/mPzr4SKjhLF36mSzvTrGAOAuI=
 			</data>
 		</dict>
 		<key>SendPhotosProgress-iPad.storyboardc/Info.plist</key>
@@ -3402,7 +3434,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pY4VvYjuCm39D69JVwzICruLS9jldjcUQxQ+ZYTgAns=
+			UgGIqIbcsiDQkM/5bUkC0xW5pCOy4b4vxmwuHaX3ZCg=
 			</data>
 		</dict>
 		<key>SendPhotosProgress.storyboardc/Info.plist</key>
@@ -3423,7 +3455,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FfwXVsD/g0STzXU+bB+qwVf2dITtgo6vFeQjsWTMORQ=
+			NnebL2lMmF0VH1Xse/yv7tkUFPfYwHDHPK0fq8OvPLw=
 			</data>
 		</dict>
 		<key>SfaTaskGpsCheckAction.storyboardc/Info.plist</key>
@@ -3444,7 +3476,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			C+Wk8lrYs+XnMiewOsaJt0uYEBajiB7CSgzIWjJBjcw=
+			/aICat4VsyZ1xbiAIgP4hZHmk7BUIB65mI1eq5uFFWU=
 			</data>
 		</dict>
 		<key>SosReportDetails.storyboardc/Info.plist</key>
@@ -3458,14 +3490,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RHYQFUlMloYbnx9CbRI1ev3yXUfol87UtU9909GZMDk=
+			polo70MclQ+SSpCGijtsMfGoIf0qN5A8ESH925zHiyY=
 			</data>
 		</dict>
 		<key>SosReportList.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			khP8g683zAQqzJ+YGgLqhGD0h+GGdlRBeB+3sdGb644=
+			rCuAzbcdtGn6cOGgj7MgX2ecptJHuIJTV5mf3YgkUyo=
 			</data>
 		</dict>
 		<key>SosReportList.storyboardc/Info.plist</key>
@@ -3486,7 +3518,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/VnoG1LMsbPJOmCZ99ibWB9f74xubtUqYkg3lx/JRSw=
+			iGhY+s9GJDYSJ4z5Wh4W8krWgYYOjg1MpmHf6S9PokU=
 			</data>
 		</dict>
 		<key>StitchingPhotoPreview.storyboardc/Info.plist</key>
@@ -3521,7 +3553,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			32UfKFBbItmbRK7ABseR02Pe3PKtNaA9YIjFXZwDiI8=
+			FUwEIQPLVa19UsbGJx+jIq14VF89ghpF3h4m7Feeg5Q=
 			</data>
 		</dict>
 		<key>StoreFilterDetails.storyboardc/Info.plist</key>
@@ -3535,35 +3567,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KYcVFLT0pYk5mMEJDHG3MU66MJN1yV8zGk7814yCzR4=
+			6Pd7dddnLYPATjefpPV7Lv1HMsMDXL2YzxPIszdX5tc=
 			</data>
 		</dict>
 		<key>StoreFilterDetails.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			99s5nenwP9GCI5nJ5nJelt7cFmt2mr4fKPg/KOkOwos=
+			QYGnKI5Hoeqia22zAzlWS7ay261/954ZOeeMRYQdwbE=
 			</data>
 		</dict>
 		<key>StoreFilterDetailsCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			73oDzWRQhLZB8yYXqKr5YDPQ0s9fD2Chj2yftaQqf8s=
+			uPf8vJjCllzVZvJxcrcEThvv48WkLX9fRQky27C47Ew=
 			</data>
 		</dict>
 		<key>StoreFilterSwitchCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yYVjO6Z4uinkDgDoOm0ERfOqSBOyl9v6hr2GzHL6zIw=
+			c23MnT5Y8NxwIenVsU2Ky2DPqj9CkW7oYnc+F+py3pk=
 			</data>
 		</dict>
 		<key>StoreFilterTypeCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4l5sY+IDE5Jp6BOlioliUGpbXJhRqSoRCKjhVh1zk2c=
+			DbisyAOlDpi1e3SHdiaFtIcD8X3ah2sYBd6PknFQGC0=
 			</data>
 		</dict>
 		<key>StoreFilters.storyboardc/Info.plist</key>
@@ -3577,28 +3609,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cCbLZtmnpz0mK/ALqfbNyhp+34FIVprfuNH+13K/ojI=
+			PTnxgJvn1VqFDK+xNMKPDTLd2fdrL7zqqOEVI1Dqs8U=
 			</data>
 		</dict>
 		<key>StoreFilters.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5pUrrkqjqsMfYhgCQfvgf/Ax0K8YcVBZziptLB/Kh1k=
+			xoMm7jVoqteBQhkOyzOo36Ml+CsMG4M9vrdW8wTapJA=
 			</data>
 		</dict>
 		<key>StoreInfoView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jigcZBqp0xA5pfEsHM1vIKiBEeKKSl3qLLAtprD1QVo=
+			6jOMsS8IE4yw+S73A3kqqzxxAYjFc1jzI4i4LM9Cp9k=
 			</data>
 		</dict>
 		<key>StoreSfaTaskCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AcBtLyXMH56uMBDseAc59Vb0aS3icefnM0Tyr9/iVzc=
+			Eo7itm+My7x8EFgh1hzY2FUKvMOlaCETTnz34x1eU18=
 			</data>
 		</dict>
 		<key>Stores.storyboardc/Info.plist</key>
@@ -3612,35 +3644,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fgcfmrVT+Y1WlH8XeHzpFEi9dkgbEWuKvgZM+X7JwU4=
+			UPoCLqD51s+dDnm8PsVtoOCrTpDHSNctEwaCIGksYn8=
 			</data>
 		</dict>
 		<key>Stores.storyboardc/StoresViewController.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QLwVa9bNnKB/Eagel5tx0jAJ2mAnlroOkZQpI5uW+Ig=
+			0Jpx3+Nb4BrOiBFrXmdD7UoieLLWXuMZF6FNR92tGq8=
 			</data>
 		</dict>
 		<key>Stores.storyboardc/zVB-mz-WUB-view-cfX-nn-Lkc.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R4+qrmHf5TxK2wmi9e9sshjRqd3WKmH+DoRRjA5GNWc=
+			IDC8mYBZ9sBWcVgtg8UkZ7lUSxqpD4Dz9SV42bOviPs=
 			</data>
 		</dict>
 		<key>Stores.storyboardc/zWD-uu-9Xa-view-K9h-re-kAp.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FTKg8sXUb0pFwHqwdBeVkM+o+uugdZLYg3YBhLYCrK0=
+			Z1Mq6oFJT94wOlrjMuzd8SBnTgQoAp4ijN9tHZET/p4=
+			</data>
+		</dict>
+		<key>StoresTipCell.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			gWsyHputHPOzKEkqzJULfeOMOr/GwnFbJnACw93/lWA=
 			</data>
 		</dict>
 		<key>SummaryReport.storyboardc/AyY-Nc-I4C-view-sOP-YQ-3In.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8egUwxGzSim5VGX2ua+NBh1jHN5BMtF6G6xhKHasAQg=
+			w7twscr/38k+C7hgnExoTlhSXvniNkyGpzwarwOGwCo=
 			</data>
 		</dict>
 		<key>SummaryReport.storyboardc/Info.plist</key>
@@ -3654,112 +3693,91 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JYf/pwMFXd0fYM9OSbCnyj9Q96rO5LCRgtSu9ZEGpos=
+			qRfNHK+KOhjoEE8u1zCEySoazeenlTL221P/HqSq0og=
 			</data>
 		</dict>
 		<key>SummaryReportPOSMCollectionViewCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YmHfT9D8TpJOz41F5WwkgpJNiuc1rrEVRQjh/hpaYUo=
+			xJtns1qABFPBJNpysR4gH87v+uDwFVwyvXflQGwvj1A=
 			</data>
 		</dict>
 		<key>SummaryReportTotalValueCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			frKa7XALc/R31qV6O3xy3I+xciH6lL1+3JpkOCKkmj4=
+			qHAlNqqjS/7YK1pS6dFGeuW3gRKlEg88taR+sc0DO/Y=
 			</data>
 		</dict>
 		<key>SummaryReportVisitInfoCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vrZC7Ym8ZNzeLmyyJ9CjNnMgC5BYZC3XSN0yXAuPolg=
-			</data>
-		</dict>
-		<key>Support.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			XNfu/B7sxEWXIpQQkGTvOFPkH0nBkl7G1NsbJuh3EZc=
-			</data>
-		</dict>
-		<key>Support.storyboardc/Info.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			H4m7pVhb9w7ID/XtSth8YqSDSF5a4VrFNPmwnXdW958=
-			</data>
-		</dict>
-		<key>Support.storyboardc/SupportViewController.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			d2aWNjm735P/LRaB8Ju8kmiO5NbiGPl+5NCp6256Azs=
+			4/pGdy4JG2Xi9ewPigZcZSt+uwa3UOdNu9dMsimIR1U=
 			</data>
 		</dict>
 		<key>TabCollectionViewCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2G72bKpM4WHX0HcZ28Rr4yWcwJxgqSwg+diA7EEEjO0=
+			04V6KzlDXp4iFzQL0Unu8GKYxyBbb3KZ+5MjiQrHwAI=
 			</data>
 		</dict>
 		<key>TakePhotosGpsCheckActionCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bXe9BzyCsRxkvP7lEJQbbnrx37T6dcoVA6htmoSp1cg=
+			kDaL3lOEGt0E4vXc0XwICWus1/2Iok0fVq6egXv7lnk=
 			</data>
 		</dict>
 		<key>TaskDetailsDocumentLinkCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			x8wb8wgGNOmKYcGxWOn4DXII3itnvRJ9HRPb2ZgKT7k=
+			Y08wJrrFR2a6Q18F0UHD9tcxxc6GPeQas0yS6bNBS3U=
 			</data>
 		</dict>
 		<key>TaskDetailsScoreCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DHw7OAR37mjgXXHqqjK1mGHQ5tkI0ux10faN8nM3CHc=
+			o41Zm4oSe1bl/i8IMIS4Qzy5zLqXWVDnplGd9CVU7Mk=
 			</data>
 		</dict>
 		<key>TaskDetailsSelectOptionCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			puzOUvWfeBxTHUs23Z2wMu2A9+L8YUmM51FN+FjVM2U=
+			3RgG0RmigQKTqWi3+dc+BQ2diGHnw1uW4PmB0Y9+fn8=
 			</data>
 		</dict>
 		<key>TaskDetailsTaskFooterCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SYmX1RSDceLapErU8pk3RKrwQes9106lfM2j+VmAHR0=
+			dUlAqRnmXkRMlT2uKUYyX7iTONNjaYnAinVn+ida0Xc=
 			</data>
 		</dict>
 		<key>TaskDetailsTaskTitleCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			de//6dL0ZWNvZ4jNLnJwsbqSSE/U+ekkZr9fjZEPMbk=
+			dnufTN5Vlcpd2oB94Y8wjJ4ksxiAf0/o2TxOr3WGfAA=
 			</data>
 		</dict>
 		<key>TaskDetailsTextQuestionCell.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Al4nKUdDSDdH0yGPO0u6tM3WLtDencfaBeFfzm6xwxM=
+			phLCmAkN+TA57SsN6l0LyCLikrehgSi25f8Rhc77x0g=
 			</data>
 		</dict>
 		<key>Tasks.storyboardc/99F-5u-bHX-view-xSR-jH-PZ9.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LbBWS+lqwf2Gn0lSlpnIJtRovFmLf0Bj2824CZERpkc=
+			5EYOU721+mMXPC3o9Bx6yOLs+xfCDynFQiax6elmp44=
 			</data>
 		</dict>
 		<key>Tasks.storyboardc/Info.plist</key>
@@ -3773,14 +3791,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+1jT0NDdna9is/UKqpvg7TruzbZtUQSlbpv6x/rgzi0=
+			B2KAwAiQzZJ2tyA5JaQKzFPbYiyvacd/axbDC6Cfo/I=
 			</data>
 		</dict>
 		<key>ValidSkuSelect.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LtMHOk1IYPeszyjZH2U3UhuGenCyhTMrJgL4E84vv/E=
+			xbgjdtmul2Txn7qIEaSaauy0Qubjdk3O1DitB357UME=
 			</data>
 		</dict>
 		<key>ValidSkuSelect.storyboardc/Info.plist</key>
@@ -3801,14 +3819,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			r/80EODfc2ncPLVW4npTdC4lX6YRmBTgx2EnHPdnLf4=
+			v1vPz/uNV3H9HXlUhHkcqMYUp4tfpNOU0lnFpbPwjP8=
 			</data>
 		</dict>
 		<key>VideoPanoramaPreview.storyboardc/AyY-Nc-I4C-view-aPB-Tf-gvS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3BWrk6SxGc8JkCXV0AkZKg+vxfOQ2RV4105qctPfAjM=
+			8XznVFo7FNmh87FPHYd8trkQyHEf+hBaIOKR99E/tJU=
 			</data>
 		</dict>
 		<key>VideoPanoramaPreview.storyboardc/Info.plist</key>
@@ -3829,7 +3847,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qm4TqpSPxShKAoTgMpRtvNBK1JiC173P5sqPbWn+dGY=
+			hE7cBJPnbilAKw+1Vg0UNOsLQgvGrd+7sTEe1SHB0MY=
 			</data>
 		</dict>
 		<key>VisitSummaryReport.storyboardc/Info.plist</key>
@@ -3864,7 +3882,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4WSGI2/iMJIu529WiGskE8cYwgRVMu36ZnRtR1XVEOU=
+			oGLX17TJa7FDhZWUxUyPjnQZoUv0wpLPUkp9BDK3hY8=
 			</data>
 		</dict>
 		<key>confetti.json</key>
@@ -3878,7 +3896,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dsel85622R5CXFSRH5bvbfmWcLJicM5ypVVIf0xpHKc=
+			Ipdu0JhQJVb2y2t6TDrTi9sFvY9dioyRH21V5vmzi4Q=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3896,7 +3914,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GtecRxYsYADj+jTUOa5wDIEZqUisPOnTRQ8gwhJNzx8=
+			Uai0jLpqtIAWO1HanbC1tcnA2v/+4M9AiQG85WBjRCQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3914,7 +3932,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nUHNqsT6BiUEQ/80PjsPkY4wMem9IwHWfa4yl6i4ycc=
+			UqakBYd6EZhGv3ePeB08gyxP87UkTnutmjoaQf+HlB4=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3932,7 +3950,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9Cv03y4aOuqUQAaR3UxbcLpzoITciVf8TqE9IfAYyW8=
+			OAOOe5+CapbRsF2Jnv/KwY2HpABNztj+S9kHh9hMmZ8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3946,18 +3964,11 @@
 			<key>optional</key>
 			<true/>
 		</dict>
-		<key>realm_swift_privacy.bundle/Info.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			hhn8KY9VF54/ag0PT5fusn5RWX+hfFNzZ5yEvxVBLig=
-			</data>
-		</dict>
 		<key>ru.lproj/Localized.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6gbKuTyGGnl1TvDjHQ3a5xJuyqXWxrJgdbhyh1I7wq8=
+			qQ/AQXSvLGmp8xMYAahSzw3lIxxmn16NjJI6x3ksiOo=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3975,7 +3986,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9Zz3pdaqas3C5KIl3bC20bWD8faLbThi+M1y0j7mPfk=
+			cDSErsT0QhLjgNk5rH1NJkqSAVFWB2wczihatPEOAnE=
 			</data>
 			<key>optional</key>
 			<true/>
